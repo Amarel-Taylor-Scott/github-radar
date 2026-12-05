@@ -2,182 +2,182 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:github.com,2026:Amarel-Taylor-Scott/github-radar/projects</id>
   <title>Interesting GitHub Projects Radar</title>
-  <updated>2026-12-04T17:58:04Z</updated>
+  <updated>2026-12-05T17:58:56Z</updated>
   <link href="https://github.com/Amarel-Taylor-Scott/github-radar/blob/main/feeds/projects/interesting-projects.md"/>
   <link rel="self" href="https://raw.githubusercontent.com/Amarel-Taylor-Scott/github-radar/main/feeds/projects/projects.atom"/>
   <entry>
-    <id>urn:github-radar:repo:n8n-io/nod</id>
-    <title>n8n-io/nod — interesting 86.7</title>
-    <link href="https://github.com/n8n-io/nod"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:hbai-ltd/toonflow-app</id>
-    <title>HBAI-Ltd/Toonflow-app — interesting 86.2</title>
-    <link href="https://github.com/HBAI-Ltd/Toonflow-app"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:heygen-com/hyperframes</id>
-    <title>heygen-com/hyperframes — interesting 84.9</title>
-    <link href="https://github.com/heygen-com/hyperframes"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:whitetowerai/ohmygame</id>
-    <title>WhiteTowerAI/ohmygame — interesting 84.4</title>
-    <link href="https://github.com/WhiteTowerAI/ohmygame"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.</summary>
-  </entry>
-  <entry>
     <id>urn:github-radar:repo:nexu-io/opengame</id>
-    <title>nexu-io/opengame — interesting 84.2</title>
+    <title>nexu-io/opengame — interesting 84.5</title>
     <link href="https://github.com/nexu-io/opengame"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more).</summary>
   </entry>
   <entry>
+    <id>urn:github-radar:repo:heygen-com/hyperframes</id>
+    <title>heygen-com/hyperframes — interesting 83.9</title>
+    <link href="https://github.com/heygen-com/hyperframes"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</summary>
+  </entry>
+  <entry>
     <id>urn:github-radar:repo:xerj-org/xerj</id>
-    <title>xerj-org/xerj — interesting 83.8</title>
+    <title>xerj-org/xerj — interesting 83.3</title>
     <link href="https://github.com/xerj-org/xerj"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.</summary>
   </entry>
   <entry>
+    <id>urn:github-radar:repo:hbai-ltd/toonflow-app</id>
+    <title>HBAI-Ltd/Toonflow-app — interesting 82.7</title>
+    <link href="https://github.com/HBAI-Ltd/Toonflow-app"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.</summary>
+  </entry>
+  <entry>
     <id>urn:github-radar:repo:kaomei/stickman-video-director</id>
-    <title>kaomei/stickman-video-director — interesting 83.5</title>
+    <title>kaomei/stickman-video-director — interesting 81.8</title>
     <link href="https://github.com/kaomei/stickman-video-director"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>AI Agent Skill (Claude Code, Codex &amp; more): Turn any script into animated stickman videos for faceless YouTube, Shorts &amp; TikTok. 20+ styles with voiceover, captions &amp; SFX. Free &amp; open-source (MIT).</summary>
   </entry>
   <entry>
-    <id>urn:github-radar:repo:ngocanhnckh/renderlint</id>
-    <title>ngocanhnckh/renderlint — interesting 82.6</title>
-    <link href="https://github.com/ngocanhnckh/renderlint"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Lint the rendered UI: catches overflowing text, low contrast, overlaps, broken responsive layouts, emoji icons and more in any web framework. Built for AI coding agents.</summary>
-  </entry>
-  <entry>
     <id>urn:github-radar:repo:k-dense-ai/scientific-agent-skills</id>
-    <title>K-Dense-AI/scientific-agent-skills — interesting 82.2</title>
+    <title>K-Dense-AI/scientific-agent-skills — interesting 81.7</title>
     <link href="https://github.com/K-Dense-AI/scientific-agent-skills"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.</summary>
   </entry>
   <entry>
-    <id>urn:github-radar:repo:sickn33/agentic-awesome-skills</id>
-    <title>sickn33/agentic-awesome-skills — interesting 81.3</title>
-    <link href="https://github.com/sickn33/agentic-awesome-skills"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</summary>
+    <id>urn:github-radar:repo:nexu-io/openmotion</id>
+    <title>nexu-io/openmotion — interesting 81.3</title>
+    <link href="https://github.com/nexu-io/openmotion"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>The open-source Claude Motion &amp; CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:othmanadi/planning-with-files</id>
+    <title>OthmanAdi/planning-with-files — interesting 81.3</title>
+    <link href="https://github.com/OthmanAdi/planning-with-files"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.</summary>
   </entry>
   <entry>
     <id>urn:github-radar:repo:thedotmack/claude-mem</id>
     <title>thedotmack/claude-mem — interesting 81.2</title>
     <link href="https://github.com/thedotmack/claude-mem"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More</summary>
   </entry>
   <entry>
-    <id>urn:github-radar:repo:erkamyaman/unslop-anything</id>
-    <title>erkamyaman/unslop-anything — interesting 81.1</title>
-    <link href="https://github.com/erkamyaman/unslop-anything"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:nexu-io/openmotion</id>
-    <title>nexu-io/openmotion — interesting 81.1</title>
-    <link href="https://github.com/nexu-io/openmotion"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>The open-source Claude Motion &amp; CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:alirezarezvani/claude-skills</id>
-    <title>alirezarezvani/claude-skills — interesting 80.7</title>
-    <link href="https://github.com/alirezarezvani/claude-skills"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial &amp; finance, and your daily productivity skills.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:asgeirtj/system_prompts_leaks</id>
-    <title>asgeirtj/system_prompts_leaks — interesting 80.4</title>
-    <link href="https://github.com/asgeirtj/system_prompts_leaks"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:graphify-labs/graphify</id>
-    <title>Graphify-Labs/graphify — interesting 79.7</title>
-    <link href="https://github.com/Graphify-Labs/graphify"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:opengeos/geolibre</id>
-    <title>opengeos/GeoLibre — interesting 79.7</title>
-    <link href="https://github.com/opengeos/GeoLibre"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:elie222/rakazo</id>
-    <title>elie222/rakazo — interesting 79.7</title>
-    <link href="https://github.com/elie222/rakazo"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Open-source Grok Bot alternative. Choose your own model and sandbox.</summary>
-  </entry>
-  <entry>
-    <id>urn:github-radar:repo:milvus-io/milvus</id>
-    <title>milvus-io/milvus — interesting 79.6</title>
-    <link href="https://github.com/milvus-io/milvus"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search</summary>
+    <id>urn:github-radar:repo:sickn33/agentic-awesome-skills</id>
+    <title>sickn33/agentic-awesome-skills — interesting 81.1</title>
+    <link href="https://github.com/sickn33/agentic-awesome-skills"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</summary>
   </entry>
   <entry>
     <id>urn:github-radar:repo:chiefgyk3d/clouds-against-humanity</id>
-    <title>ChiefGyk3D/Clouds-Against-Humanity — interesting 79.0</title>
+    <title>ChiefGyk3D/Clouds-Against-Humanity — interesting 80.8</title>
     <link href="https://github.com/ChiefGyk3D/Clouds-Against-Humanity"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.</summary>
   </entry>
   <entry>
+    <id>urn:github-radar:repo:erkamyaman/unslop-anything</id>
+    <title>erkamyaman/unslop-anything — interesting 80.6</title>
+    <link href="https://github.com/erkamyaman/unslop-anything"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:tt-a1i/archify</id>
+    <title>tt-a1i/archify — interesting 80.4</title>
+    <link href="https://github.com/tt-a1i/archify"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:alirezarezvani/claude-skills</id>
+    <title>alirezarezvani/claude-skills — interesting 80.4</title>
+    <link href="https://github.com/alirezarezvani/claude-skills"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial &amp; finance, and your daily productivity skills.</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:devswha/ovis</id>
+    <title>devswha/ovis — interesting 79.9</title>
+    <link href="https://github.com/devswha/ovis"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Ovis (formerly herdr web UI): free, open-source browser and phone client for herdr. Chat and live terminal for Claude Code, Codex and every agent pane, remote PCs over SSH, web push alerts</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:milvus-io/milvus</id>
+    <title>milvus-io/milvus — interesting 79.7</title>
+    <link href="https://github.com/milvus-io/milvus"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:community-scripts/proxmoxve</id>
+    <title>community-scripts/ProxmoxVE — interesting 79.6</title>
+    <link href="https://github.com/community-scripts/ProxmoxVE"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Proxmox VE Helper-Scripts (Community Edition) </summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:graphify-labs/graphify</id>
+    <title>Graphify-Labs/graphify — interesting 79.5</title>
+    <link href="https://github.com/Graphify-Labs/graphify"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:t8y2/dbx</id>
+    <title>t8y2/dbx — interesting 79.4</title>
+    <link href="https://github.com/t8y2/dbx"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:opengeos/geolibre</id>
+    <title>opengeos/GeoLibre — interesting 79.3</title>
+    <link href="https://github.com/opengeos/GeoLibre"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.</summary>
+  </entry>
+  <entry>
+    <id>urn:github-radar:repo:orama-interactive/pixelorama</id>
+    <title>Orama-Interactive/Pixelorama — interesting 78.6</title>
+    <link href="https://github.com/Orama-Interactive/Pixelorama"/>
+    <updated>2026-12-05T17:58:56Z</updated>
+    <summary>Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!</summary>
+  </entry>
+  <entry>
     <id>urn:github-radar:repo:kestra-io/kestra</id>
-    <title>kestra-io/kestra — interesting 76.7</title>
+    <title>kestra-io/kestra — interesting 77.2</title>
     <link href="https://github.com/kestra-io/kestra"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.</summary>
   </entry>
   <entry>
     <id>urn:github-radar:repo:nvidia/skills</id>
-    <title>NVIDIA/skills — interesting 75.9</title>
+    <title>NVIDIA/skills — interesting 75.7</title>
     <link href="https://github.com/NVIDIA/skills"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.</summary>
   </entry>
   <entry>
     <id>urn:github-radar:repo:aiwatchdogsindia/aiwatchdogs.in</id>
-    <title>aiwatchdogsindia/aiwatchdogs.in — interesting 74.8</title>
+    <title>aiwatchdogsindia/aiwatchdogs.in — interesting 71.5</title>
     <link href="https://github.com/aiwatchdogsindia/aiwatchdogs.in"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>AI Watchdogs India (aiwatchdogs.in) — Open-source MIT distributed AI agent swarm auditing Government of India public spending with deterministic verification and RTI Act 2005 drafts.</summary>
   </entry>
   <entry>
-    <id>urn:github-radar:repo:datazip-inc/olake-go</id>
-    <title>datazip-inc/olake-go — interesting 74.4</title>
-    <link href="https://github.com/datazip-inc/olake-go"/>
-    <updated>2026-12-04T17:58:04Z</updated>
-    <summary>OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.</summary>
-  </entry>
-  <entry>
     <id>urn:github-radar:repo:sahandtkod-byte/biosuite-ultra</id>
-    <title>sahandtkod-byte/BioSuite-Ultra — interesting 71.5</title>
+    <title>sahandtkod-byte/BioSuite-Ultra — interesting 70.3</title>
     <link href="https://github.com/sahandtkod-byte/BioSuite-Ultra"/>
-    <updated>2026-12-04T17:58:04Z</updated>
+    <updated>2026-12-05T17:58:56Z</updated>
     <summary>Integrated pure-Python bioinformatics platform: 47 analysis modules, 105 plotting functions, molecular cloning with 169 restriction enzymes, and reproducible workflows through Python, CLI, GUI, and REST API.</summary>
   </entry>
 </feed>
