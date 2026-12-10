@@ -1,6 +1,6 @@
 # GitHub Project Radars
 
-_Generated 2026-12-08T21:22:12+00:00._
+_Generated 2026-12-10T00:04:49+00:00._
 
 One read-only engine publishes domain-specific catalogs of high-quality, confidence-aware high-momentum, novel, up-and-coming, and interesting GitHub projects.
 
@@ -8,21 +8,21 @@ One read-only engine publishes domain-specific catalogs of high-quality, confide
 
 | Catalog | Projects | Description |
 |:--------|---------:|:------------|
-| [Interesting GitHub Projects Radar](interesting-projects.md) | 2,659 | A cross-domain shortlist of unusually interesting, well-maintained, fast-growing, novel, or under-recognized open-source projects. |
-| [AI Agents Radar](ai-agents.md) | 212 | Agent runtimes, coding agents, multi-agent systems, tool-using assistants, orchestration engines, and agent infrastructure. |
+| [Interesting GitHub Projects Radar](interesting-projects.md) | 2,685 | A cross-domain shortlist of unusually interesting, well-maintained, fast-growing, novel, or under-recognized open-source projects. |
+| [AI Agents Radar](ai-agents.md) | 211 | Agent runtimes, coding agents, multi-agent systems, tool-using assistants, orchestration engines, and agent infrastructure. |
 | [AI Engineering Radar](ai-engineering.md) | 216 | LLM infrastructure, RAG, inference, evaluation, observability, model serving, vector systems, and production ML tooling. |
 | [Developer Tools Radar](developer-tools.md) | 180 | Editors, terminals, CLIs, debuggers, API clients, build tools, code intelligence, testing, and developer-experience projects. |
 | [Data Engineering Radar](data-engineering.md) | 160 | Data pipelines, ETL and ELT, orchestration, streaming, warehouses, lakehouses, analytics engineering, and data-quality tools. |
-| [Cybersecurity Tools Radar](cybersecurity.md) | 172 | Defensive security, AppSec, vulnerability discovery, reverse engineering, threat intelligence, privacy, and security automation. |
+| [Cybersecurity Tools Radar](cybersecurity.md) | 173 | Defensive security, AppSec, vulnerability discovery, reverse engineering, threat intelligence, privacy, and security automation. |
 | [Robotics and Embodied AI Radar](robotics.md) | 151 | Robotics frameworks, simulation, ROS, autonomy, drones, control, embodied AI, sensing, and real-world machine intelligence. |
 | [Geospatial and Mapping Radar](geospatial.md) | 155 | GIS, mapping, routing, spatial databases, Earth observation, geospatial analytics, and digital-twin infrastructure. |
-| [Creative Computing Radar](creative-computing.md) | 179 | Creative coding, graphics, animation, video, audio, generative art, design tools, 3D engines, and programmable media. |
-| [Self-Hosted and Local-First Radar](self-hosted.md) | 183 | Self-hosted applications, personal clouds, local-first software, homelab infrastructure, privacy tools, and independent automation. |
-| [Scientific Computing Radar](scientific-computing.md) | 178 | Numerical computing, simulation, solvers, research software, reproducible science, and scientific-machine-learning infrastructure. |
+| [Creative Computing Radar](creative-computing.md) | 181 | Creative coding, graphics, animation, video, audio, generative art, design tools, 3D engines, and programmable media. |
+| [Self-Hosted and Local-First Radar](self-hosted.md) | 182 | Self-hosted applications, personal clouds, local-first software, homelab infrastructure, privacy tools, and independent automation. |
+| [Scientific Computing Radar](scientific-computing.md) | 179 | Numerical computing, simulation, solvers, research software, reproducible science, and scientific-machine-learning infrastructure. |
 | [Databases and Storage Radar](databases.md) | 162 | SQL, NoSQL, distributed databases, vector databases, storage engines, search systems, caches, and data infrastructure. |
 | [Cloud-Native Infrastructure Radar](cloud-native.md) | 182 | Kubernetes, containers, service meshes, observability, platform engineering, deployment, and cloud-native runtime infrastructure. |
-| [Bioinformatics and Computational Biology Radar](bioinformatics.md) | 166 | Genomics, single-cell analysis, computational biology, biomedical data, sequence analysis, and reproducible life-science tooling. |
-| [Civic Technology Radar](civic-tech.md) | 128 | Open government, public-interest technology, civic participation, public data, mobility standards, and accountable institutions. |
-| [Accessibility and Assistive Technology Radar](accessibility.md) | 172 | Accessibility testing, assistive technology, inclusive interfaces, screen-reader tooling, captions, speech, and adaptive software. |
-| [Game Development Radar](game-development.md) | 124 | Game engines, rendering, tooling, procedural generation, simulation, networking, asset pipelines, and open-source game development. |
-| [Business Automation Radar](business-automation.md) | 152 | Workflow automation, low-code platforms, internal tools, integration systems, process orchestration, and open-source business operations. |
+| [Bioinformatics and Computational Biology Radar](bioinformatics.md) | 169 | Genomics, single-cell analysis, computational biology, biomedical data, sequence analysis, and reproducible life-science tooling. |
+| [Civic Technology Radar](civic-tech.md) | 131 | Open government, public-interest technology, civic participation, public data, mobility standards, and accountable institutions. |
+| [Accessibility and Assistive Technology Radar](accessibility.md) | 173 | Accessibility testing, assistive technology, inclusive interfaces, screen-reader tooling, captions, speech, and adaptive software. |
+| [Game Development Radar](game-development.md) | 126 | Game engines, rendering, tooling, procedural generation, simulation, networking, asset pipelines, and open-source game development. |
+| [Business Automation Radar](business-automation.md) | 151 | Workflow automation, low-code platforms, internal tools, integration systems, process orchestration, and open-source business operations. |
