@@ -1,26 +1,26 @@
 # Project Radar evidence audit
 
-_Generated 2026-12-11T02:37:55+00:00._
+_Generated 2026-12-12T02:28:24+00:00._
 
 This report measures evidence coverage. A low percentage is a collection or verification gap, not a negative judgment about the underlying projects.
 
 | Catalog | Projects | Eligible | Observed | 7d measured | Community | License | Active 30d | Review flags | Median quality |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Interesting GitHub Projects Radar | 2,676 | 91.4% | 97.2% | 93.4% | 8.2% | 80.8% | 87.7% | 61.6% | 49.9 |
-| AI Agents Radar | 212 | 92.5% | 96.7% | 94.3% | 25.0% | 86.3% | 89.6% | 76.9% | 50.9 |
-| AI Engineering Radar | 218 | 93.1% | 99.1% | 96.8% | 16.1% | 86.7% | 89.9% | 62.4% | 48.8 |
-| Developer Tools Radar | 180 | 97.8% | 95.6% | 92.2% | 13.3% | 87.8% | 90.0% | 81.1% | 50.4 |
-| Data Engineering Radar | 160 | 95.0% | 100.0% | 96.9% | 9.4% | 83.1% | 90.6% | 53.8% | 50.7 |
-| Cybersecurity Tools Radar | 172 | 93.0% | 98.3% | 94.8% | 7.6% | 76.2% | 86.0% | 62.8% | 51.0 |
-| Robotics and Embodied AI Radar | 150 | 82.0% | 93.3% | 89.3% | 10.7% | 79.3% | 87.3% | 54.0% | 50.5 |
-| Geospatial and Mapping Radar | 155 | 90.3% | 100.0% | 96.1% | 11.0% | 78.1% | 91.0% | 65.2% | 49.9 |
-| Creative Computing Radar | 181 | 87.3% | 95.6% | 90.6% | 8.3% | 74.6% | 82.3% | 61.3% | 49.0 |
-| Self-Hosted and Local-First Radar | 185 | 96.2% | 91.4% | 86.5% | 16.2% | 87.0% | 95.7% | 76.2% | 49.8 |
-| Scientific Computing Radar | 180 | 93.3% | 97.8% | 96.1% | 14.4% | 78.9% | 81.7% | 45.6% | 48.6 |
-| Databases and Storage Radar | 162 | 98.1% | 96.3% | 93.2% | 15.4% | 74.7% | 94.4% | 64.8% | 47.1 |
-| Cloud-Native Infrastructure Radar | 182 | 94.0% | 99.5% | 97.8% | 11.0% | 89.0% | 92.9% | 71.4% | 52.2 |
-| Bioinformatics and Computational Biology Radar | 169 | 84.6% | 98.2% | 91.7% | 9.5% | 79.9% | 84.6% | 38.5% | 51.6 |
-| Civic Technology Radar | 130 | 81.5% | 96.9% | 92.3% | 10.8% | 77.7% | 82.3% | 20.0% | 50.2 |
-| Accessibility and Assistive Technology Radar | 173 | 87.9% | 95.4% | 91.9% | 7.5% | 85.5% | 82.1% | 43.4% | 49.1 |
-| Game Development Radar | 125 | 87.2% | 100.0% | 93.6% | 18.4% | 65.6% | 91.2% | 64.0% | 46.9 |
-| Business Automation Radar | 150 | 92.0% | 98.0% | 94.7% | 14.0% | 75.3% | 84.0% | 66.0% | 49.5 |
+| Interesting GitHub Projects Radar | 2,690 | 91.6% | 96.7% | 92.7% | 8.2% | 80.3% | 88.0% | 62.0% | 49.7 |
+| AI Agents Radar | 212 | 91.5% | 92.0% | 90.6% | 24.1% | 86.3% | 90.1% | 75.9% | 50.8 |
+| AI Engineering Radar | 219 | 92.7% | 99.5% | 96.3% | 15.1% | 87.7% | 89.5% | 63.0% | 49.1 |
+| Developer Tools Radar | 180 | 97.8% | 91.1% | 90.6% | 16.7% | 88.9% | 90.6% | 80.6% | 48.4 |
+| Data Engineering Radar | 160 | 95.0% | 98.8% | 96.2% | 9.4% | 83.1% | 90.6% | 54.4% | 50.2 |
+| Cybersecurity Tools Radar | 174 | 92.5% | 98.3% | 95.4% | 7.5% | 77.0% | 85.6% | 59.8% | 50.6 |
+| Robotics and Embodied AI Radar | 150 | 82.7% | 96.0% | 89.3% | 12.0% | 79.3% | 87.3% | 54.0% | 49.5 |
+| Geospatial and Mapping Radar | 155 | 91.0% | 99.4% | 96.8% | 11.0% | 78.7% | 91.0% | 67.1% | 49.2 |
+| Creative Computing Radar | 182 | 90.7% | 98.9% | 91.2% | 8.2% | 76.9% | 82.4% | 61.5% | 48.4 |
+| Self-Hosted and Local-First Radar | 184 | 95.1% | 91.3% | 88.6% | 15.8% | 83.2% | 94.6% | 79.9% | 49.5 |
+| Scientific Computing Radar | 180 | 92.8% | 99.4% | 96.1% | 13.3% | 78.9% | 82.8% | 45.6% | 49.4 |
+| Databases and Storage Radar | 162 | 98.1% | 97.5% | 94.4% | 16.7% | 72.2% | 95.7% | 63.0% | 49.6 |
+| Cloud-Native Infrastructure Radar | 182 | 94.0% | 100.0% | 97.8% | 11.0% | 89.0% | 92.3% | 71.4% | 52.3 |
+| Bioinformatics and Computational Biology Radar | 168 | 85.7% | 95.8% | 90.5% | 9.5% | 76.8% | 83.9% | 38.7% | 50.3 |
+| Civic Technology Radar | 130 | 81.5% | 98.5% | 92.3% | 10.8% | 76.9% | 83.1% | 20.8% | 50.4 |
+| Accessibility and Assistive Technology Radar | 175 | 89.7% | 94.3% | 89.7% | 7.4% | 81.7% | 83.4% | 45.1% | 48.5 |
+| Game Development Radar | 127 | 87.4% | 96.1% | 89.0% | 17.3% | 66.1% | 91.3% | 66.9% | 44.8 |
+| Business Automation Radar | 152 | 92.8% | 98.0% | 94.1% | 13.2% | 75.7% | 84.9% | 65.1% | 49.5 |

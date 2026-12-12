@@ -1,310 +1,310 @@
 {
   "schema_version": 2,
   "schema_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/github-radar/main/schemas/project-radar-manifest-v2.schema.json",
-  "generated_at": "2026-12-11T02:37:55+00:00",
-  "source_commit": "eaaeeab7c2d4f148e5e62c24c3e97bc8f5560978",
+  "generated_at": "2026-12-12T02:28:24+00:00",
+  "source_commit": "3f064293e31791272c20282e8e7f82e6d76be38b",
   "file_count": 76,
-  "total_bytes": 69629661,
+  "total_bytes": 69614842,
   "files": [
     {
       "scope": "feed",
       "path": "README.md",
       "bytes": 3923,
-      "sha256": "bb1df39a42c5192a87e66effc2f63ede3eee1fdd9fb430995303fd02e26f12aa"
+      "sha256": "019cfdaa9c665459de6542a4ead80b80d5a54b4c5b6d4b14aed75c0dcddbff60"
     },
     {
       "scope": "feed",
       "path": "accessibility.json",
-      "bytes": 14438,
-      "sha256": "02612723ba9a4be31990f076cf4a81349dc2bbaec0ff8df63085afd25fe9f8c6"
+      "bytes": 14459,
+      "sha256": "09f7d7a1d5b1f8f1e20f508d009c785c8b7fdc6fd6e259e1019997c30fb7b960"
     },
     {
       "scope": "feed",
       "path": "accessibility.md",
-      "bytes": 65464,
-      "sha256": "41d1b9d3521f0115694720b22f3672c0b12328f9bdde4e7b538d8587d5042976"
+      "bytes": 65775,
+      "sha256": "97680a4b3c7af9e1d658d34e01f3b3e56140083ee4404cb6451aa36267d335dd"
     },
     {
       "scope": "feed",
       "path": "ai-agents.json",
-      "bytes": 15532,
-      "sha256": "9440db2adfe76aa98fbab7dca52c8881f01fd527731d895d522588a499ba7b33"
+      "bytes": 15588,
+      "sha256": "750c5f33e67b2ab0ef0407d92907dc74847f54fafbddf9ea978bd4c4b7a813b3"
     },
     {
       "scope": "feed",
       "path": "ai-agents.md",
-      "bytes": 70063,
-      "sha256": "bfd6f40e2d6d0716b6f1120370d94d3df31f451d1344e2ccfd59976e1047ce68"
+      "bytes": 69466,
+      "sha256": "1e26caced4c8e6f3a30854245600a1f9b680ff7259ca7ac10877fc565291ae3d"
     },
     {
       "scope": "feed",
       "path": "ai-engineering.json",
-      "bytes": 15546,
-      "sha256": "bea3bf619f4b48877448b1780bebd47334d7af8ffb9d3428c97011825f70b091"
+      "bytes": 15581,
+      "sha256": "d1f8a2832cfc4ed0b51d7bea5863bc0d9381e912f11a833b92a9ff77d7ecd6b4"
     },
     {
       "scope": "feed",
       "path": "ai-engineering.md",
-      "bytes": 69716,
-      "sha256": "b99d30a86175e62e47de58929de83f43029435fa9a863438e787a52e11518e67"
+      "bytes": 69271,
+      "sha256": "f05d35969ee3dd70c8516c7c0b72affef907c1836c3ad624357c7aa85dc6d008"
     },
     {
       "scope": "feed",
       "path": "audit.json",
-      "bytes": 13027,
-      "sha256": "a93699d1aaaae045f8182e34a82b6ffdeb40b0785bb36c3b2558de91973de3db"
+      "bytes": 13024,
+      "sha256": "1e2e9cec99a07b56b3bf7a8ce8ad5f61aa726c33aa38383a64bc5c0e44505fe0"
     },
     {
       "scope": "feed",
       "path": "audit.md",
-      "bytes": 2217,
-      "sha256": "ad8919aef066cc67f6c0b19134611829765040dec7138926b693aa5d4ef9559a"
+      "bytes": 2215,
+      "sha256": "16936e1025e0a81681932755bd14531f6f40315f126aaeef633bf779798759aa"
     },
     {
       "scope": "feed",
       "path": "bioinformatics.json",
-      "bytes": 14179,
-      "sha256": "ab1e84cbac113de227bb63ccfb1ce4c0394918e8d868886641416e1473065c2f"
+      "bytes": 14148,
+      "sha256": "318f370721f472c1e18071977c6bd31666763a78b07b58e540c0032f2271ddd8"
     },
     {
       "scope": "feed",
       "path": "bioinformatics.md",
-      "bytes": 61994,
-      "sha256": "9ebf5232c81e410a2105289511bbee61ac9a90a8bf8a2ec0180bb9f5cac9b70b"
+      "bytes": 61673,
+      "sha256": "ff1248af31394fdc335a6b6ff95ae13775215b63e771d16970c07c231de6d6f4"
     },
     {
       "scope": "feed",
       "path": "business-automation.json",
-      "bytes": 13295,
-      "sha256": "318af93408f6a85ef560757966f0cf16367dd151c3b2f165dd76e361ca8af665"
+      "bytes": 13402,
+      "sha256": "f9b15039d9bfe3ca8f7f500750a87036b376643a993aa370ebc917629aed01e2"
     },
     {
       "scope": "feed",
       "path": "business-automation.md",
-      "bytes": 68431,
-      "sha256": "73486a59a15ac93b6a6ee62c7deb4e176d04c30136cb7fb38fd1c3c56a29224c"
+      "bytes": 68677,
+      "sha256": "37bc9a500fe81b50b49f27dcbbb95d0a0776bf7ea4879495746a0a563d70ea11"
     },
     {
       "scope": "feed",
       "path": "changes.json",
-      "bytes": 1442151,
-      "sha256": "8c8fd7b6c3dea555e284026d34f557812501030096d2ec1e527d6f0457b63340"
+      "bytes": 1364229,
+      "sha256": "81d3f54380523e1cf2220c76e39670ffca057d81317a689fbb86c51fe2094d7c"
     },
     {
       "scope": "feed",
       "path": "changes.md",
-      "bytes": 20857,
-      "sha256": "e2be8df289cdce4a37a331f9bcc41bd18a9f7c4229d21decdb2eba06e92ac6ff"
+      "bytes": 20925,
+      "sha256": "7f8199b11c88a11963b41de953fea3a0e0aa6a5a957194434b6e84a9d801159d"
     },
     {
       "scope": "feed",
       "path": "civic-tech.json",
-      "bytes": 13791,
-      "sha256": "43848d6d9bf712ae60b2a65da27eb6d9b1e1814122ba78ceb7b40cb95b859897"
+      "bytes": 13798,
+      "sha256": "96a2a65b2dae63f943329663d79c1f7e2525b7f72fa99cd47976a4c8316d775a"
     },
     {
       "scope": "feed",
       "path": "civic-tech.md",
-      "bytes": 63993,
-      "sha256": "4264a1ac7707a0b506e03df234e5c00886e98b971d430aea2ec54113fa01d5bb"
+      "bytes": 63829,
+      "sha256": "e4347b3aef9525adab7c8b4d8ddb0953ae583c3443874df6a4465316669b5f80"
     },
     {
       "scope": "feed",
       "path": "cloud-native.json",
-      "bytes": 13690,
-      "sha256": "dc69fd8d44f547bcb4ca81f1ae28d247b076eed511da8058faf942dcb355f07a"
+      "bytes": 13701,
+      "sha256": "b5245324013be187dc7c44b0480c07c2da65e3b5415e57d1c17fb764043c9def"
     },
     {
       "scope": "feed",
       "path": "cloud-native.md",
-      "bytes": 59758,
-      "sha256": "14f01b8bf51fb8a68f0dcd7b38dcd8f6e9ac9eee82da9fd1607e9cbd4eaf2b82"
+      "bytes": 59859,
+      "sha256": "e160709971944aa7103c7cd160743a5383f5bd89028d12fd1673247c6087db14"
     },
     {
       "scope": "feed",
       "path": "creative-computing.json",
-      "bytes": 14980,
-      "sha256": "aeb00ac8bddb8e8df3696998caac0410cb44d2fe34ea12e6348f9a94fb30b1e8"
+      "bytes": 14960,
+      "sha256": "d44090b64689f175715c5b1bf1d9f063a80067c6c7c141109db9e7a4fb351140"
     },
     {
       "scope": "feed",
       "path": "creative-computing.md",
-      "bytes": 67582,
-      "sha256": "770063e6edaed87ba21bf35e0fcdae7b5568ab955307dbd3470e15f0f48f8c77"
+      "bytes": 67929,
+      "sha256": "e5fc26f096b982ab1b52ca3f27ae39dbbc50e52ca27d48b60e62c220af4065d9"
     },
     {
       "scope": "feed",
       "path": "cybersecurity.json",
-      "bytes": 14530,
-      "sha256": "e7b3ede071a62948203b73680e924631b4258e1ed86a838243f5a3c4996c4447"
+      "bytes": 14667,
+      "sha256": "813bd14d34633f67515cc1feef43e37e360c358c971cf3f1026c872535f4b51b"
     },
     {
       "scope": "feed",
       "path": "cybersecurity.md",
-      "bytes": 68847,
-      "sha256": "3a44a4fb2bdcd24cb95a44491388d5e78e2d5e14dd2b607d4092cbf6c6b63503"
+      "bytes": 68715,
+      "sha256": "5c34403152c848d04e226702de327bc9b901c4370038fdfe478920f6c37c232b"
     },
     {
       "scope": "feed",
       "path": "data-engineering.json",
-      "bytes": 13745,
-      "sha256": "007fc49c88dd49fcdc673bd70a5a68b6e672a8e3a5d3505ee41ccef5788b4c38"
+      "bytes": 13708,
+      "sha256": "daca2ec192ccfed0ff25cc29bc050657346bacb2f27e0c26264f4f4ab3aca3d0"
     },
     {
       "scope": "feed",
       "path": "data-engineering.md",
-      "bytes": 64463,
-      "sha256": "877324df6aa57bc3f20435b2dbaed5f109037609c7d6a1512f0f8345f5977d19"
+      "bytes": 64141,
+      "sha256": "404f52c0192e305aadd9110c75a62d173d7114b88475fb4f70aba1156cefb4f2"
     },
     {
       "scope": "feed",
       "path": "databases.json",
-      "bytes": 12750,
-      "sha256": "036d391dc415fcc423adeba0b11f313f144a7562a708c9ee9d078b534e44c878"
+      "bytes": 13077,
+      "sha256": "dba2aaa41be2e8d1231a801f4cc70f4fbed8d97bb743a7917552614c93f97583"
     },
     {
       "scope": "feed",
       "path": "databases.md",
-      "bytes": 64546,
-      "sha256": "dd5dd08342bba6504de7c42cdbe011aeeb9c8201ce907c134ac1324063f6df5b"
+      "bytes": 63908,
+      "sha256": "9a99d7da409c74ea1471e56e83ae834d0acbd12d2e2511c9ceab02d355f141f1"
     },
     {
       "scope": "feed",
       "path": "developer-tools.json",
-      "bytes": 13946,
-      "sha256": "3436ae820d93835baabb29d26b43f8b89d9f00c1ba727f4efa36ef6af93c3543"
+      "bytes": 13777,
+      "sha256": "0b554fd1fae4eb69f2c99f0ea934db6d4fa0aea40936aa7df877d6016b9e3796"
     },
     {
       "scope": "feed",
       "path": "developer-tools.md",
-      "bytes": 68189,
-      "sha256": "61382734221ff263e524cc29a295227500c4901faf73a05d267507cf810378fe"
+      "bytes": 67451,
+      "sha256": "d425c58a12fbc865d2b5bdbdbe12631fa2f6997c32d367184c4d094a2a918e1f"
     },
     {
       "scope": "feed",
       "path": "game-development.json",
-      "bytes": 11848,
-      "sha256": "906ea25418ef1dbb6186855b5d2ae54b8c0c1536fc3eadadaca87fac1b6cc445"
+      "bytes": 11968,
+      "sha256": "8adff22726e317aaf70c9db3d5c3a5633b9a3fca46916fbe8b8b4d512af1f717"
     },
     {
       "scope": "feed",
       "path": "game-development.md",
-      "bytes": 60335,
-      "sha256": "d29caeaef206d6014d4bdf81a9051ede9dff4658f1af51750efa07d8833c42a0"
+      "bytes": 60515,
+      "sha256": "3c73afa31a53691cf15a031231d8a8743e5a222ae1303cb20a8371bbcbee7282"
     },
     {
       "scope": "feed",
       "path": "geospatial.json",
-      "bytes": 13369,
-      "sha256": "f81623305195bc835a7441c2e470a75882763d471572ab2eaf5e2cbd854aa5da"
+      "bytes": 13404,
+      "sha256": "fc55266b12f6d38f841125897ce73ff469131189c088c57bb5b6189e90ddfabc"
     },
     {
       "scope": "feed",
       "path": "geospatial.md",
-      "bytes": 63864,
-      "sha256": "7c652f72ecc353562346567dc362c76c8773950187fd9479eb083ec3b62ee0cf"
+      "bytes": 63354,
+      "sha256": "efcd17d83448bea8ad48804dfb364cc2e113687db79934f0dca491cc44df693e"
     },
     {
       "scope": "feed",
       "path": "history.json",
-      "bytes": 36326357,
-      "sha256": "e8fdff36b7ffb41f062d14641e8f005731a86d257c64bffd2fd4512637175907"
+      "bytes": 36333518,
+      "sha256": "e531b02f145b7aab8026d6db66bd5e1c720c6bde83ed72fc19c185a355f2c53f"
     },
     {
       "scope": "feed",
       "path": "interesting-projects.json",
-      "bytes": 99117,
-      "sha256": "2c5c0862a3826883a6b8160d46423a0dc3fc2aadba9ecd1f580c628325ca0f16"
+      "bytes": 99532,
+      "sha256": "d031d50bf551021b82e523f20562ff8635fbf6ea318f0928d8c2fa51f9317c43"
     },
     {
       "scope": "feed",
       "path": "interesting-projects.md",
-      "bytes": 70104,
-      "sha256": "9db4a520d578bd66f5f71a5207222b09b193b91432b8cee53a6cb6465878ac19"
+      "bytes": 70075,
+      "sha256": "b2b0c9b0dda58edc64ba39fc7d944b5d78a7bddde4a1cf3dbb8a948cffbf0221"
     },
     {
       "scope": "feed",
       "path": "latest.json",
-      "bytes": 10444034,
-      "sha256": "c414b4e26faa22cef8620c39ee5b6d9ec2ae39156035841ad84975d05ed26c70"
+      "bytes": 10491682,
+      "sha256": "ad3016caa134618594233fcf685a779bc5ca48b7e5f8cd14411a4222cb5a519a"
     },
     {
       "scope": "feed",
       "path": "projects.atom",
-      "bytes": 13037,
-      "sha256": "7ea260a9d3085cf3476ba2f9bca240e8fc6f7e7a45659d5ff6b13198f082c698"
+      "bytes": 13360,
+      "sha256": "783ef4c8cd765bea05c134724211fec5bf1a48c1a0af611d74a7bf96dba3a8cd"
     },
     {
       "scope": "feed",
       "path": "review-queue.json",
-      "bytes": 153207,
-      "sha256": "9aafb6c4821e34d11fd440ec7e5fd94df02fc47f692b14920ad9031ff6a62049"
+      "bytes": 154651,
+      "sha256": "ffdf04d0de6470b26f8c52697a06ef092eaef73ab5915649729b8b527c615674"
     },
     {
       "scope": "feed",
       "path": "review-queue.md",
-      "bytes": 33398,
-      "sha256": "09880e9df9737897b994bd49263b1b14af8a49f6eda1f661fb2834a305084789"
+      "bytes": 34197,
+      "sha256": "d5166779d027cbcc4ecf511a7d1236210c943361fdf63c0b3fd6c4cfa2bb8522"
     },
     {
       "scope": "feed",
       "path": "robotics.json",
-      "bytes": 14039,
-      "sha256": "a3ad90aed2b8ee8ca83c70f32ee4181ed01f830a79bf4fb4c7aff5b419354933"
+      "bytes": 13985,
+      "sha256": "d411c4e7d8deb5030c7997f6b33212b4cbc4df8725ecb7fba87f3b6b432c8afc"
     },
     {
       "scope": "feed",
       "path": "robotics.md",
-      "bytes": 63028,
-      "sha256": "71a68f0720ec0230d9eb9cc2288a383b908589a9218643ab05dfcf547e5ed22c"
+      "bytes": 63505,
+      "sha256": "755536edd38f220f2edb27e5cac7243558fe0f6a55e92650e82c4b4da0bf508a"
     },
     {
       "scope": "feed",
       "path": "scientific-computing.json",
-      "bytes": 14653,
-      "sha256": "a63c0412f00327754907b9587d144b3776ea24430e7c272c986fbe9b6454ce7e"
+      "bytes": 14819,
+      "sha256": "2a9a805a05f95e6a8e0c50b2675113b08d13a809c52f5bdac1cd7dd59aeb5e0d"
     },
     {
       "scope": "feed",
       "path": "scientific-computing.md",
-      "bytes": 66491,
-      "sha256": "a4bf4e30a933c7c87fd071313054a2e2bbf955156c8cac6212979d5f429b1d12"
+      "bytes": 65918,
+      "sha256": "90862d40d74c9c707de2f5d484465375dd92484f5190eac24f71d40cf1f91ac6"
     },
     {
       "scope": "feed",
       "path": "self-hosted.json",
-      "bytes": 13984,
-      "sha256": "a3d5f1878b51708798977da6831cbcd1dade4f3d4173030f53bb9ee7701d52d6"
+      "bytes": 13848,
+      "sha256": "daa4906d5ef4bfa9fd11fc165211d1ce083153dffc944c946e4d81e3f983372e"
     },
     {
       "scope": "feed",
       "path": "self-hosted.md",
-      "bytes": 69002,
-      "sha256": "d55a852b06ce3ea0f941c53f34f24d3ce08c6a4914b91b9fe0147d31f9bbd76c"
+      "bytes": 68549,
+      "sha256": "f0bc777d34bc1276f39ec5563d52fb1731c30c96f85214b59614052dae1f6e50"
     },
     {
       "scope": "feed",
       "path": "status.json",
       "bytes": 1193,
-      "sha256": "66c40a22c50bbf9aaf029ba024501fbc6420f93d87f407ad57a8267b328e88db"
+      "sha256": "c6f251e3813f375642cd863fda45094a47acae213b530c26891c6846da8c7840"
     },
     {
       "scope": "site",
       "path": "audit.json",
-      "bytes": 13027,
-      "sha256": "a93699d1aaaae045f8182e34a82b6ffdeb40b0785bb36c3b2558de91973de3db"
+      "bytes": 13024,
+      "sha256": "1e2e9cec99a07b56b3bf7a8ce8ad5f61aa726c33aa38383a64bc5c0e44505fe0"
     },
     {
       "scope": "site",
       "path": "audit.md",
-      "bytes": 2217,
-      "sha256": "ad8919aef066cc67f6c0b19134611829765040dec7138926b693aa5d4ef9559a"
+      "bytes": 2215,
+      "sha256": "16936e1025e0a81681932755bd14531f6f40315f126aaeef633bf779798759aa"
     },
     {
       "scope": "site",
       "path": "badges/accessibility.json",
       "bytes": 129,
-      "sha256": "5a443c8b7913d749f8d32aeb059d452fe8bea55bbf39767341af8a972fe997f2"
+      "sha256": "dd87124cc3bfb18bef3c72be8d8472dabb9b7b3d12177d037267f74106f1cb7a"
     },
     {
       "scope": "site",
@@ -316,19 +316,19 @@
       "scope": "site",
       "path": "badges/ai-engineering.json",
       "bytes": 105,
-      "sha256": "a02f5b3293989b3be10c99a469a6f8b4b53352d0e7fc75ccee83b07391505bc4"
+      "sha256": "252654fb0d76e537c93a8788d619bb361268582331e4cbfc05d9c2d51f90410e"
     },
     {
       "scope": "site",
       "path": "badges/bioinformatics.json",
       "bytes": 131,
-      "sha256": "2a7ba47d12d153d2d1641412b65d9e33820da31d71484344b4f71212c928b7a7"
+      "sha256": "3e11b86a6c60e183ef8ab4b09dfb104e0ef77911c6017be09c8f52493d44a20c"
     },
     {
       "scope": "site",
       "path": "badges/business-automation.json",
       "bytes": 110,
-      "sha256": "2c23d9f717160bac0429020827ba8f24e8a7c7b0c757b321d6ad7bccd71e22a5"
+      "sha256": "2d5d030ee93e71e4442ba1849cd62729f76acfaff373f38948c7514c2f7f0627"
     },
     {
       "scope": "site",
@@ -346,19 +346,19 @@
       "scope": "site",
       "path": "badges/count.json",
       "bytes": 89,
-      "sha256": "202eb33ef8526489c2d322327138ca78ac88db059126371f3b1cff504cd581a3"
+      "sha256": "69ec744e34293f2ceb99758507be7a240ed5bde1c08d17fb93ab29a65c9f5825"
     },
     {
       "scope": "site",
       "path": "badges/creative-computing.json",
       "bytes": 109,
-      "sha256": "0832116b6385ac771db398b8502d83f98148a7784baabd2eabba08041f06fbdc"
+      "sha256": "1bc63b8d93976e8ef88d8fd6791584acec65181055391ff2db1d5220a7fb3a5b"
     },
     {
       "scope": "site",
       "path": "badges/cybersecurity.json",
       "bytes": 110,
-      "sha256": "8a0b7f8444119ea4675973ac8e2b0f0f4b5d6d0e6588911b2b977b24faa9fc6b"
+      "sha256": "edffded22753c39ad9fd84d9fec5cbf54b2393b5fb467a26f885c371057d0608"
     },
     {
       "scope": "site",
@@ -382,13 +382,13 @@
       "scope": "site",
       "path": "badges/freshness.json",
       "bytes": 100,
-      "sha256": "db2ae8871cc6c1d6afd792ccac9820238807c5f40273338ff55cb422e70dac9f"
+      "sha256": "b032addf5df284bdd44baee37c4db013029ca787f6700bf32bd29dcb9de030d3"
     },
     {
       "scope": "site",
       "path": "badges/game-development.json",
       "bytes": 107,
-      "sha256": "344401da4561d7f448f07056f18263d089e61a47fb2ab3c73716f93f0d550cbd"
+      "sha256": "59f84b7236ac2c3776add87565edab9df7314ad85e955ce94a0420975a8f8a0c"
     },
     {
       "scope": "site",
@@ -400,7 +400,7 @@
       "scope": "site",
       "path": "badges/interesting-projects.json",
       "bytes": 120,
-      "sha256": "40aed5fa32abe8bbfa0e1b6af91b4410ffce779cc27c73d51c0c175efcf415ab"
+      "sha256": "44a7f7e2ab75b975dcb5e881ccf05cfa9507c2864ee5ab5b702bb4ae75fa035c"
     },
     {
       "scope": "site",
@@ -418,49 +418,49 @@
       "scope": "site",
       "path": "badges/self-hosted.json",
       "bytes": 118,
-      "sha256": "651bba185e3fb817d3de512e540961e5c3342fde1b2b7d575541e2566cb761c5"
+      "sha256": "397a01bb2a619399716900729c6c4cdc8311ee2d582e58de424b62cc8005c937"
     },
     {
       "scope": "site",
       "path": "changes.json",
-      "bytes": 1442151,
-      "sha256": "8c8fd7b6c3dea555e284026d34f557812501030096d2ec1e527d6f0457b63340"
+      "bytes": 1364229,
+      "sha256": "81d3f54380523e1cf2220c76e39670ffca057d81317a689fbb86c51fe2094d7c"
     },
     {
       "scope": "site",
       "path": "changes.md",
-      "bytes": 20857,
-      "sha256": "e2be8df289cdce4a37a331f9bcc41bd18a9f7c4229d21decdb2eba06e92ac6ff"
+      "bytes": 20925,
+      "sha256": "7f8199b11c88a11963b41de953fea3a0e0aa6a5a957194434b6e84a9d801159d"
     },
     {
       "scope": "site",
       "path": "index.html",
-      "bytes": 7528813,
-      "sha256": "1ce5b943846d6fce360844abda608f8a42b9cdb6ded50d3452c2560c35cb87d4"
+      "bytes": 7564393,
+      "sha256": "e1bd0475127eb80f71a7911971551476eaff3af5f76df5d4c3af1d97e3398a92"
     },
     {
       "scope": "site",
       "path": "latest.json",
-      "bytes": 10444034,
-      "sha256": "c414b4e26faa22cef8620c39ee5b6d9ec2ae39156035841ad84975d05ed26c70"
+      "bytes": 10491682,
+      "sha256": "ad3016caa134618594233fcf685a779bc5ca48b7e5f8cd14411a4222cb5a519a"
     },
     {
       "scope": "site",
       "path": "projects.atom",
-      "bytes": 13037,
-      "sha256": "7ea260a9d3085cf3476ba2f9bca240e8fc6f7e7a45659d5ff6b13198f082c698"
+      "bytes": 13360,
+      "sha256": "783ef4c8cd765bea05c134724211fec5bf1a48c1a0af611d74a7bf96dba3a8cd"
     },
     {
       "scope": "site",
       "path": "review-queue.json",
-      "bytes": 153207,
-      "sha256": "9aafb6c4821e34d11fd440ec7e5fd94df02fc47f692b14920ad9031ff6a62049"
+      "bytes": 154651,
+      "sha256": "ffdf04d0de6470b26f8c52697a06ef092eaef73ab5915649729b8b527c615674"
     },
     {
       "scope": "site",
       "path": "review-queue.md",
-      "bytes": 33398,
-      "sha256": "09880e9df9737897b994bd49263b1b14af8a49f6eda1f661fb2834a305084789"
+      "bytes": 34197,
+      "sha256": "d5166779d027cbcc4ecf511a7d1236210c943361fdf63c0b3fd6c4cfa2bb8522"
     }
   ]
 }
