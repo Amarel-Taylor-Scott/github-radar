@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T00:29:56+00:00",
+  "generated_at": "2026-12-14T00:06:21+00:00",
   "catalog": {
     "id": "claude-skills",
     "title": "Claude Skills Radar",
     "description": "Popular, high-momentum, and newly emerging Claude skills and Agent Skills-compatible SKILL.md components."
   },
-  "count": 78,
+  "count": 20,
   "dataset": "latest.json",
   "filter": {
     "catalog_id": "claude-skills"
@@ -14,89 +14,16 @@
   "leaderboards": {
     "high_momentum": [
       "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills",
-      "skill:wellwelwel/lagune:.claude/skills/ui",
-      "skill:dexforce/embodichain:.claude/skills/pr",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
-      "skill:talmolab/sleap:.claude/skills/pr",
-      "skill:vinix24/vnx-orchestration:.claude/skills/pm",
-      "skill:harperreed/dotfiles:.claude/skills/uv",
-      "skill:adamayoung/tmdb:.claude/skills/pr",
-      "skill:rsicarelli/fakt:.claude/skills/pr",
-      "skill:manakuro/asana-clone-app:.claude/skills/pr",
-      "skill:srizzon/git-city:.claude/skills/gg",
-      "skill:xlang-ai/cua-gym:.claude/skills/os",
-      "skill:davidroliverba/architectkb:.claude/skills/q",
-      "skill:maotoumao/cebian:.claude/skills/cl",
-      "skill:bamlab/flashlight:.claude/skills/pr",
-      "skill:pluginslab/wp-agentic-admin:.claude/skills/pr",
-      "skill:srid/haskell-flake:.claude/skills/do",
-      "skill:eric-tramel/slop-guard:.claude/skills/qa",
-      "skill:getnao/sylph:.claude/skills/x",
-      "skill:quantumaikr/quant.cpp:.claude/skills/qa",
-      "skill:howard36/probase:.claude/skills/pr",
-      "skill:tatsh/macprefs:.claude/skills/ci",
-      "skill:zmerlynn/manifold-csg:.claude/skills/pr",
-      "skill:usk6666/yorishiro-proxy:.claude/skills/pr"
+      "skill:vercel-labs/skills:skills/find-skills"
     ],
     "rising": [
-      "skill:wellwelwel/lagune:.claude/skills/ui",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
       "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills",
-      "skill:dexforce/embodichain:.claude/skills/pr",
-      "skill:vinix24/vnx-orchestration:.claude/skills/pm",
-      "skill:talmolab/sleap:.claude/skills/pr",
-      "skill:harperreed/dotfiles:.claude/skills/uv",
-      "skill:adamayoung/tmdb:.claude/skills/pr",
-      "skill:maotoumao/cebian:.claude/skills/cl",
-      "skill:rsicarelli/fakt:.claude/skills/pr",
-      "skill:xlang-ai/cua-gym:.claude/skills/os",
-      "skill:davidroliverba/architectkb:.claude/skills/q",
-      "skill:manakuro/asana-clone-app:.claude/skills/pr",
-      "skill:srizzon/git-city:.claude/skills/gg",
-      "skill:pluginslab/wp-agentic-admin:.claude/skills/pr",
-      "skill:getnao/sylph:.claude/skills/x",
-      "skill:bamlab/flashlight:.claude/skills/pr",
-      "skill:quantumaikr/quant.cpp:.claude/skills/qa",
-      "skill:eric-tramel/slop-guard:.claude/skills/qa",
-      "skill:srid/haskell-flake:.claude/skills/do",
-      "skill:howard36/probase:.claude/skills/pr",
-      "skill:usk6666/yorishiro-proxy:.claude/skills/pr",
-      "skill:zmerlynn/manifold-csg:.claude/skills/pr",
-      "skill:gaia-research/gaia-skill-tree:.claude/skills/pr"
+      "skill:vercel-labs/skills:skills/find-skills"
     ],
     "popular": [
       "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills",
-      "skill:srizzon/git-city:.claude/skills/gg",
-      "skill:bamlab/flashlight:.claude/skills/pr",
-      "skill:wellwelwel/lagune:.claude/skills/ui",
-      "skill:dexforce/embodichain:.claude/skills/pr",
-      "skill:maotoumao/cebian:.claude/skills/cl",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
-      "skill:talmolab/sleap:.claude/skills/pr",
-      "skill:vinix24/vnx-orchestration:.claude/skills/pm",
-      "skill:adamayoung/tmdb:.claude/skills/pr",
-      "skill:srid/haskell-flake:.claude/skills/do",
-      "skill:harperreed/dotfiles:.claude/skills/uv",
-      "skill:eric-tramel/slop-guard:.claude/skills/qa",
-      "skill:shugo/textbringer:.claude/skills/pr",
-      "skill:llama-farm/llamafarm:.claude/skills/wt",
-      "skill:finos/morphir:.claude/skills/kb",
-      "skill:tatsh/macprefs:.claude/skills/ci",
-      "skill:quantumaikr/quant.cpp:.claude/skills/qa",
-      "skill:getnao/sylph:.claude/skills/x",
-      "skill:rsicarelli/fakt:.claude/skills/pr",
-      "skill:zmerlynn/manifold-csg:.claude/skills/pr",
-      "skill:xlang-ai/cua-gym:.claude/skills/os",
-      "skill:prestashopcorp/ps_mbo:.claude/skills/pr",
-      "skill:danny-sg/internals-viewer:.claude/skills/ui"
+      "skill:vercel-labs/skills:skills/find-skills"
     ],
-    "new": [
-      "skill:wellwelwel/lagune:.claude/skills/ui",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
-      "skill:yaralahruthik/find-me-a-job:.claude/skills/fh"
-    ]
+    "new": []
   }
 }

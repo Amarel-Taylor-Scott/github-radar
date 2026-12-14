@@ -2,7 +2,7 @@
 
 Claude Code and Claude Cowork plugins discovered through official, reviewed-community, and manifest-backed GitHub sources.
 
-_Generated 2026-12-13T00:29:56+00:00. Rankings are regenerated daily._
+_Generated 2026-12-14T00:06:21+00:00. Rankings are regenerated daily._
 
 > Momentum belongs to the GitHub repository. A skill or plugin inside a monorepo inherits that repository signal; its exact path and provenance remain in the JSON record.
 
@@ -10,121 +10,121 @@ _Generated 2026-12-13T00:29:56+00:00. Rankings are regenerated daily._
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [ponytail](https://github.com/DietrichGebert/ponytail) | plugin | claude | 210,615 | +4795 | 98.6 | +4795 stars/7d; pushed 0d ago; official/reviewed source |
-| 2 | [career-ops](https://github.com/career-ops-hq/career-ops) | plugin | claude, gemini-cli | 88,124 | +1386 | 93.4 | +1386 stars/7d; pushed 0d ago; 2 sources |
-| 3 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 736 | +736 | 93.1 | +736 stars/7d; pushed 1d ago; official/reviewed source |
-| 4 | [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development) | plugin | claude | 1,582 | +369 | 92.4 | +369 stars/7d; pushed 1d ago; official/reviewed source |
-| 5 | [vercel](https://github.com/vercel/vercel-plugin) | plugin | claude | 368 | +368 | 91.6 | +368 stars/7d; pushed 1d ago; official/reviewed source |
-| 6 | [expo](https://github.com/expo/skills/tree/main/plugins/expo) | plugin | claude | 4,401 | +92 | 91.5 | +92 stars/7d; pushed 1d ago; official/reviewed source |
-| 7 | [agents](https://github.com/wshobson/agents) | plugin | claude | 43,516 | +238 | 90.8 | +238 stars/7d; pushed 0d ago |
-| 8 | [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | claude | 122,714 | +737 | 88.3 | +737 stars/7d; pushed 0d ago; official/reviewed source |
-| 9 | [security-guidance](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance) | plugin | claude | 49,717 | +434 | 88.2 | +434 stars/7d; pushed 0d ago; official/reviewed source |
-| 10 | [terminal-browser](https://github.com/zenbu-labs/terminal-browser) | plugin | claude | 5,372 | +149 | 87.3 | +149 stars/7d; pushed 0d ago |
-| 11 | [promptfoo-evals](https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo-evals) | plugin | claude | 28,301 | +237 | 86.0 | +237 stars/7d; pushed 0d ago; official/reviewed source |
-| 12 | [Sales](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) | plugin | claude | 37,953 | +281 | 85.9 | +281 stars/7d; pushed 1d ago; official/reviewed source |
-| 13 | [next-ai-drawio](https://github.com/DayuanJiang/next-ai-draw-io/tree/main/packages/claude-plugin) | plugin | claude | 37,522 | +139 | 85.7 | +139 stars/7d; pushed 0d ago; official/reviewed source |
-| 14 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | plugin | claude | 6,312 | +540 | 85.5 | +540 stars/7d; new (112d) |
-| 15 | [skills](https://github.com/wondelai/skills) | plugin | claude | 3,400 | +334 | 84.8 | +334 stars/7d; pushed 12d ago |
-| 16 | [socraticode](https://github.com/giancarloerra/SocratiCode) | plugin | claude, gemini-cli | 3,402 | +10 | 83.3 | +10 stars/7d; pushed 0d ago; official/reviewed source |
-| 17 | [nvidia-skills](https://github.com/NVIDIA/skills/tree/main/plugins/nvidia-skills) | plugin | claude | 4,442 | +76 | 83.1 | +76 stars/7d; pushed 0d ago; official/reviewed source |
-| 18 | [playwright-pro](https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro) | plugin | claude | 31,210 | +235 | 83.0 | +235 stars/7d; pushed 7d ago; official/reviewed source |
-| 19 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 26,945 | +1500 | 82.7 | +1500 stars/7d; new (90d); pushed 0d ago |
-| 20 | [harness](https://github.com/revfactory/harness) | plugin | claude | 9,457 | +23 | 82.7 | +23 stars/7d; official/reviewed source; 2 sources |
-| 21 | [rustunnel](https://github.com/joaoh82/rustunnel/tree/main/plugins/claude-code) | plugin | claude | 680 | +11 | 82.6 | +11 stars/7d; pushed 0d ago; official/reviewed source |
-| 22 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | plugin | claude | 65,979 | +1254 | 82.5 | +1254 stars/7d; pushed 1d ago |
-| 23 | [stripe](https://github.com/stripe/ai/tree/main/providers/claude/plugin) | plugin | claude | 2,133 | +18 | 82.5 | +18 stars/7d; pushed 2d ago; official/reviewed source |
-| 24 | [amd-skills](https://github.com/amd/skills/tree/main/skills) | plugin | claude | 534 | +9 | 82.3 | +9 stars/7d; pushed 0d ago; official/reviewed source |
-| 25 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | plugin | claude, gemini-cli | 1,617 | +12 | 82.3 | +12 stars/7d; pushed 0d ago; official/reviewed source |
+| 1 | [ponytail](https://github.com/DietrichGebert/ponytail) | plugin | claude | 211,933 | +5346 | 98.7 | +5346 stars/7d; pushed 0d ago; official/reviewed source |
+| 2 | [Sales](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) | plugin | claude | 38,030 | +321 | 95.3 | +321 stars/7d; pushed 2d ago; official/reviewed source |
+| 3 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 740 | +740 | 93.0 | +740 stars/7d; pushed 2d ago; official/reviewed source |
+| 4 | [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development) | plugin | claude | 1,611 | +396 | 92.3 | +396 stars/7d; pushed 2d ago; official/reviewed source |
+| 5 | [vercel](https://github.com/vercel/vercel-plugin) | plugin | claude | 370 | +370 | 91.4 | +370 stars/7d; pushed 2d ago; official/reviewed source |
+| 6 | [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | claude | 122,816 | +673 | 87.0 | +673 stars/7d; pushed 0d ago; official/reviewed source |
+| 7 | [security-guidance](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance) | plugin | claude | 49,814 | +440 | 86.9 | +440 stars/7d; pushed 0d ago; official/reviewed source |
+| 8 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | plugin | claude | 6,357 | +556 | 85.6 | +556 stars/7d; new (113d) |
+| 9 | [floorplan](https://github.com/haydenschmitty/floorplan) | plugin | claude | 8,169 | +422 | 85.2 | +422 stars/7d; new (47d) |
+| 10 | [youdotcom-agent-skills](https://github.com/youdotcom-oss/agent-skills) | plugin | claude | 113 | +113 | 84.8 | +113 stars/7d; pushed 1d ago; official/reviewed source |
+| 11 | [promptfoo-evals](https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo-evals) | plugin | claude | 28,339 | +220 | 84.8 | +220 stars/7d; pushed 0d ago; official/reviewed source |
+| 12 | [career-ops](https://github.com/career-ops-hq/career-ops) | plugin | claude, gemini-cli | 88,283 | +1105 | 82.5 | +1105 stars/7d; pushed 0d ago; 2 sources |
+| 13 | [sonarqube](https://github.com/SonarSource/sonarqube-agent-plugins) | plugin | claude | 119 | +119 | 81.8 | +119 stars/7d; pushed 6d ago; official/reviewed source |
+| 14 | [playwright-pro](https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro) | plugin | claude | 31,246 | +218 | 81.8 | +218 stars/7d; pushed 8d ago; official/reviewed source |
+| 15 | [skills](https://github.com/wondelai/skills) | plugin | claude | 3,419 | +302 | 81.7 | +302 stars/7d; pushed 13d ago |
+| 16 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 27,046 | +1253 | 81.5 | +1253 stars/7d; new (91d); pushed 0d ago |
+| 17 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | plugin | claude | 66,146 | +1146 | 81.2 | +1146 stars/7d; pushed 2d ago |
+| 18 | [harness](https://github.com/revfactory/harness) | plugin | claude | 9,462 | +27 | 80.7 | +27 stars/7d; official/reviewed source; 2 sources |
+| 19 | [fiftyone](https://github.com/voxel51/fiftyone-skills) | plugin | claude | 49 | +49 | 80.3 | +49 stars/7d; official/reviewed source; 2 sources |
+| 20 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | plugin | claude | 66,354 | +1100 | 80.1 | +1100 stars/7d; pushed 3d ago |
+| 21 | [supabase](https://github.com/supabase-community/supabase-plugin) | plugin | claude | 69 | +69 | 80.0 | +69 stars/7d; official/reviewed source; 2 sources |
+| 22 | [canva](https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva) | plugin | claude | 204 | +13 | 79.7 | +13 stars/7d; pushed 0d ago; official/reviewed source |
+| 23 | [agents](https://github.com/wshobson/agents) | plugin | claude | 43,556 | +228 | 79.5 | +228 stars/7d; pushed 1d ago |
+| 24 | [databricks](https://github.com/databricks/databricks-agent-skills/tree/main/plugins/databricks/claude) | plugin | claude | 437 | +10 | 79.4 | +10 stars/7d; pushed 0d ago; official/reviewed source |
+| 25 | [netsuite-finance-analyst](https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-finance-analyst) | plugin | claude | 393 | +3 | 79.2 | +3 stars/7d; pushed 0d ago; official/reviewed source |
 
 ## Up and coming
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [ponytail](https://github.com/DietrichGebert/ponytail) | plugin | claude | 210,615 | +4795 | 98.2 | +4795 stars/7d; pushed 0d ago; official/reviewed source |
-| 2 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 736 | +736 | 95.2 | +736 stars/7d; pushed 1d ago; official/reviewed source |
-| 3 | [career-ops](https://github.com/career-ops-hq/career-ops) | plugin | claude, gemini-cli | 88,124 | +1386 | 92.9 | +1386 stars/7d; pushed 0d ago; 2 sources |
-| 4 | [vercel](https://github.com/vercel/vercel-plugin) | plugin | claude | 368 | +368 | 91.0 | +368 stars/7d; pushed 1d ago; official/reviewed source |
-| 5 | [terminal-browser](https://github.com/zenbu-labs/terminal-browser) | plugin | claude | 5,372 | +149 | 89.7 | +149 stars/7d; pushed 0d ago |
-| 6 | [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development) | plugin | claude | 1,582 | +369 | 89.2 | +369 stars/7d; pushed 1d ago; official/reviewed source |
-| 7 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | plugin | claude | 6,312 | +540 | 88.7 | +540 stars/7d; new (112d) |
-| 8 | [expo](https://github.com/expo/skills/tree/main/plugins/expo) | plugin | claude | 4,401 | +92 | 88.5 | +92 stars/7d; pushed 1d ago; official/reviewed source |
-| 9 | [agents](https://github.com/wshobson/agents) | plugin | claude | 43,516 | +238 | 86.2 | +238 stars/7d; pushed 0d ago |
-| 10 | [amd-skills](https://github.com/amd/skills/tree/main/skills) | plugin | claude | 534 | +9 | 84.2 | +9 stars/7d; pushed 0d ago; official/reviewed source |
-| 11 | [rustunnel](https://github.com/joaoh82/rustunnel/tree/main/plugins/claude-code) | plugin | claude | 680 | +11 | 83.6 | +11 stars/7d; pushed 0d ago; official/reviewed source |
-| 12 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | plugin | claude, gemini-cli | 1,617 | +12 | 83.5 | +12 stars/7d; pushed 0d ago; official/reviewed source |
-| 13 | [skills](https://github.com/wondelai/skills) | plugin | claude | 3,400 | +334 | 83.4 | +334 stars/7d; pushed 12d ago |
-| 14 | [harness](https://github.com/revfactory/harness) | plugin | claude | 9,457 | +23 | 83.2 | +23 stars/7d; official/reviewed source; 2 sources |
-| 15 | [supabase](https://github.com/supabase-community/supabase-plugin) | plugin | claude | 68 | +68 | 83.1 | +68 stars/7d; official/reviewed source; 2 sources |
-| 16 | [origin](https://github.com/7xuanlu/origin/tree/main/plugin) | plugin | claude | 505 | +3 | 82.9 | +3 stars/7d; pushed 0d ago; official/reviewed source |
-| 17 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 26,945 | +1500 | 82.8 | +1500 stars/7d; new (90d); pushed 0d ago |
-| 18 | [claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | plugin | claude | 1,592 | +29 | 82.6 | +29 stars/7d; official/reviewed source; 2 sources |
-| 19 | [quickdesign](https://github.com/anthropics/claude-plugins-community/tree/main/quickdesign) | plugin | claude | 5,010 | +23 | 82.1 | +23 stars/7d; pushed 4d ago; official/reviewed source |
-| 20 | [security-guidance](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance) | plugin | claude | 49,717 | +434 | 81.9 | +434 stars/7d; pushed 0d ago; official/reviewed source |
-| 21 | [Hostinger](https://github.com/hostinger/claude-plugin) | plugin | claude | 15 | +2 | 81.9 | +2 stars/7d; pushed 0d ago; official/reviewed source |
-| 22 | [socraticode](https://github.com/giancarloerra/SocratiCode) | plugin | claude, gemini-cli | 3,402 | +10 | 81.8 | +10 stars/7d; pushed 0d ago; official/reviewed source |
-| 23 | [vsql-extension-builder](https://github.com/villagesql/villagesql-skills) | plugin | claude | 5 | +5 | 81.6 | +5 stars/7d; pushed 3d ago; official/reviewed source |
-| 24 | [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | claude | 122,714 | +737 | 81.5 | +737 stars/7d; pushed 0d ago; official/reviewed source |
-| 25 | [spotify-ads-api](https://github.com/spotify/ads-claude-plugin) | plugin | claude | 22 | +22 | 81.4 | +22 stars/7d; official/reviewed source; 2 sources |
+| 1 | [ponytail](https://github.com/DietrichGebert/ponytail) | plugin | claude | 211,933 | +5346 | 98.2 | +5346 stars/7d; pushed 0d ago; official/reviewed source |
+| 2 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 740 | +740 | 95.0 | +740 stars/7d; pushed 2d ago; official/reviewed source |
+| 3 | [Sales](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) | plugin | claude | 38,030 | +321 | 91.1 | +321 stars/7d; pushed 2d ago; official/reviewed source |
+| 4 | [vercel](https://github.com/vercel/vercel-plugin) | plugin | claude | 370 | +370 | 90.7 | +370 stars/7d; pushed 2d ago; official/reviewed source |
+| 5 | [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development) | plugin | claude | 1,611 | +396 | 89.0 | +396 stars/7d; pushed 2d ago; official/reviewed source |
+| 6 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | plugin | claude | 6,357 | +556 | 88.7 | +556 stars/7d; new (113d) |
+| 7 | [floorplan](https://github.com/haydenschmitty/floorplan) | plugin | claude | 8,169 | +422 | 88.5 | +422 stars/7d; new (47d) |
+| 8 | [youdotcom-agent-skills](https://github.com/youdotcom-oss/agent-skills) | plugin | claude | 113 | +113 | 83.2 | +113 stars/7d; pushed 1d ago; official/reviewed source |
+| 9 | [supabase](https://github.com/supabase-community/supabase-plugin) | plugin | claude | 69 | +69 | 83.2 | +69 stars/7d; official/reviewed source; 2 sources |
+| 10 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 27,046 | +1253 | 81.4 | +1253 stars/7d; new (91d); pushed 0d ago |
+| 11 | [spotify-ads-api](https://github.com/spotify/ads-claude-plugin) | plugin | claude | 22 | +22 | 81.4 | +22 stars/7d; official/reviewed source; 2 sources |
+| 12 | [sonarqube](https://github.com/SonarSource/sonarqube-agent-plugins) | plugin | claude | 119 | +119 | 81.0 | +119 stars/7d; pushed 6d ago; official/reviewed source |
+| 13 | [harness](https://github.com/revfactory/harness) | plugin | claude | 9,462 | +27 | 80.9 | +27 stars/7d; official/reviewed source; 2 sources |
+| 14 | [career-ops](https://github.com/career-ops-hq/career-ops) | plugin | claude, gemini-cli | 88,283 | +1105 | 80.8 | +1105 stars/7d; pushed 0d ago; 2 sources |
+| 15 | [security-guidance](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance) | plugin | claude | 49,814 | +440 | 80.5 | +440 stars/7d; pushed 0d ago; official/reviewed source |
+| 16 | [origin](https://github.com/7xuanlu/origin/tree/main/plugin) | plugin | claude | 506 | +4 | 80.5 | +4 stars/7d; pushed 0d ago; official/reviewed source |
+| 17 | [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | claude | 122,816 | +673 | 80.0 | +673 stars/7d; pushed 0d ago; official/reviewed source |
+| 18 | [skills](https://github.com/wondelai/skills) | plugin | claude | 3,419 | +302 | 80.0 | +302 stars/7d; pushed 13d ago |
+| 19 | [shopify-ai-toolkit](https://github.com/Shopify/Shopify-AI-Toolkit) | plugin | claude, gemini-cli | 669 | +6 | 80.0 | +6 stars/7d; pushed 2d ago; official/reviewed source |
+| 20 | [rustunnel](https://github.com/joaoh82/rustunnel/tree/main/plugins/claude-code) | plugin | claude | 683 | +10 | 79.9 | +10 stars/7d; pushed 1d ago; official/reviewed source |
+| 21 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | plugin | claude | 7,478 | +528 | 79.9 | +528 stars/7d; new (22d); pushed 0d ago |
+| 22 | [claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | plugin | claude | 1,597 | +30 | 79.8 | +30 stars/7d; official/reviewed source; 2 sources |
+| 23 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | plugin | claude | 66,354 | +1100 | 79.6 | +1100 stars/7d; pushed 3d ago |
+| 24 | [fiftyone](https://github.com/voxel51/fiftyone-skills) | plugin | claude | 49 | +49 | 79.3 | +49 stars/7d; official/reviewed source; 2 sources |
+| 25 | [pixelfx](https://github.com/patch-gg/pixelfx) | plugin | claude | 12,640 | +897 | 78.6 | +897 stars/7d; new (44d) |
 
 ## Most popular
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [ponytail](https://github.com/DietrichGebert/ponytail) | plugin | claude | 210,615 | +4795 | 98.3 | +4795 stars/7d; pushed 0d ago; official/reviewed source |
-| 2 | [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | claude | 122,714 | +737 | 98.0 | +737 stars/7d; pushed 0d ago; official/reviewed source |
-| 3 | [security-guidance](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance) | plugin | claude | 49,717 | +434 | 97.7 | +434 stars/7d; pushed 0d ago; official/reviewed source |
-| 4 | [next-ai-drawio](https://github.com/DayuanJiang/next-ai-draw-io/tree/main/packages/claude-plugin) | plugin | claude | 37,522 | +139 | 95.4 | +139 stars/7d; pushed 0d ago; official/reviewed source |
-| 5 | [promptfoo-evals](https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo-evals) | plugin | claude | 28,301 | +237 | 95.2 | +237 stars/7d; pushed 0d ago; official/reviewed source |
-| 6 | [Sales](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) | plugin | claude | 37,953 | +281 | 94.8 | +281 stars/7d; pushed 1d ago; official/reviewed source |
-| 7 | [career-ops](https://github.com/career-ops-hq/career-ops) | plugin | claude, gemini-cli | 88,124 | +1386 | 93.1 | +1386 stars/7d; pushed 0d ago; 2 sources |
-| 8 | [desktop-commander](https://github.com/wonderwhy-er/DesktopCommanderMCP/tree/main/plugins/claude) | plugin | claude | 10,598 | +51 | 91.8 | +51 stars/7d; pushed 1d ago; official/reviewed source |
-| 9 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | plugin | claude | 65,979 | +1254 | 91.3 | +1254 stars/7d; pushed 1d ago |
-| 10 | [agents](https://github.com/wshobson/agents) | plugin | claude | 43,516 | +238 | 90.8 | +238 stars/7d; pushed 0d ago |
-| 11 | [playwright-pro](https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro) | plugin | claude | 31,210 | +235 | 90.7 | +235 stars/7d; pushed 7d ago; official/reviewed source |
-| 12 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 26,945 | +1500 | 90.3 | +1500 stars/7d; new (90d); pushed 0d ago |
-| 13 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | plugin | claude | 66,226 | +1347 | 89.5 | +1347 stars/7d; pushed 2d ago |
-| 14 | [universal-modder](https://github.com/rehan-remade/universal-modder) | plugin | claude | 10,163 | +88 | 88.5 | +88 stars/7d; new (73d); pushed 0d ago |
-| 15 | [harness](https://github.com/revfactory/harness) | plugin | claude | 9,457 | +23 | 85.8 | +23 stars/7d; official/reviewed source; 2 sources |
-| 16 | [nvidia-skills](https://github.com/NVIDIA/skills/tree/main/plugins/nvidia-skills) | plugin | claude | 4,442 | +76 | 85.3 | +76 stars/7d; pushed 0d ago; official/reviewed source |
-| 17 | [pixelfx](https://github.com/patch-gg/pixelfx) | plugin | claude | 12,443 | +915 | 83.8 | +915 stars/7d; new (43d) |
-| 18 | [expo](https://github.com/expo/skills/tree/main/plugins/expo) | plugin | claude | 4,401 | +92 | 83.1 | +92 stars/7d; pushed 1d ago; official/reviewed source |
-| 19 | [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development) | plugin | claude | 1,582 | +369 | 82.4 | +369 stars/7d; pushed 1d ago; official/reviewed source |
-| 20 | [aws-agents](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents) | plugin | claude | 3,812 | +35 | 82.2 | +35 stars/7d; pushed 0d ago; official/reviewed source |
-| 21 | [mcp-apps](https://github.com/modelcontextprotocol/ext-apps/tree/main/plugins/mcp-apps) | plugin | claude | 3,238 | +33 | 81.8 | +33 stars/7d; pushed 0d ago; official/reviewed source |
-| 22 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 736 | +736 | 81.4 | +736 stars/7d; pushed 1d ago; official/reviewed source |
-| 23 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | plugin | claude | 28,959 | +2706 | 81.3 | +2706 stars/7d; new (77d) |
-| 24 | [socraticode](https://github.com/giancarloerra/SocratiCode) | plugin | claude, gemini-cli | 3,402 | +10 | 81.3 | +10 stars/7d; pushed 0d ago; official/reviewed source |
-| 25 | [whodb](https://github.com/clidey/whodb/tree/main/cli/external-plugin/whodb) | plugin | claude | 5,082 | +2 | 81.0 | +2 stars/7d; pushed 0d ago; official/reviewed source |
+| 1 | [ponytail](https://github.com/DietrichGebert/ponytail) | plugin | claude | 211,933 | +5346 | 98.3 | +5346 stars/7d; pushed 0d ago; official/reviewed source |
+| 2 | [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | claude | 122,816 | +673 | 98.0 | +673 stars/7d; pushed 0d ago; official/reviewed source |
+| 3 | [security-guidance](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance) | plugin | claude | 49,814 | +440 | 97.7 | +440 stars/7d; pushed 0d ago; official/reviewed source |
+| 4 | [promptfoo-evals](https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo-evals) | plugin | claude | 28,339 | +220 | 95.2 | +220 stars/7d; pushed 0d ago; official/reviewed source |
+| 5 | [Sales](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) | plugin | claude | 38,030 | +321 | 94.6 | +321 stars/7d; pushed 2d ago; official/reviewed source |
+| 6 | [next-ai-drawio](https://github.com/DayuanJiang/next-ai-draw-io/tree/main/packages/claude-plugin) | plugin | claude | 37,536 | +112 | 93.6 | +112 stars/7d; pushed 0d ago; official/reviewed source |
+| 7 | [career-ops](https://github.com/career-ops-hq/career-ops) | plugin | claude, gemini-cli | 88,283 | +1105 | 93.1 | +1105 stars/7d; pushed 0d ago; 2 sources |
+| 8 | [desktop-commander](https://github.com/wonderwhy-er/DesktopCommanderMCP/tree/main/plugins/claude) | plugin | claude | 10,604 | +40 | 91.5 | +40 stars/7d; pushed 2d ago; official/reviewed source |
+| 9 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | plugin | claude | 66,146 | +1146 | 91.0 | +1146 stars/7d; pushed 2d ago |
+| 10 | [playwright-pro](https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro) | plugin | claude | 31,246 | +218 | 90.6 | +218 stars/7d; pushed 8d ago; official/reviewed source |
+| 11 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 27,046 | +1253 | 90.3 | +1253 stars/7d; new (91d); pushed 0d ago |
+| 12 | [agents](https://github.com/wshobson/agents) | plugin | claude | 43,556 | +228 | 89.8 | +228 stars/7d; pushed 1d ago |
+| 13 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | plugin | claude | 66,354 | +1100 | 89.3 | +1100 stars/7d; pushed 3d ago |
+| 14 | [universal-modder](https://github.com/rehan-remade/universal-modder) | plugin | claude | 10,172 | +81 | 86.7 | +81 stars/7d; new (74d); pushed 0d ago |
+| 15 | [harness](https://github.com/revfactory/harness) | plugin | claude | 9,462 | +27 | 85.9 | +27 stars/7d; official/reviewed source; 2 sources |
+| 16 | [pixelfx](https://github.com/patch-gg/pixelfx) | plugin | claude | 12,640 | +897 | 83.9 | +897 stars/7d; new (44d) |
+| 17 | [nvidia-skills](https://github.com/NVIDIA/skills/tree/main/plugins/nvidia-skills) | plugin | claude | 4,449 | +67 | 83.5 | +67 stars/7d; pushed 0d ago; official/reviewed source |
+| 18 | [aws-agents](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-agents) | plugin | claude | 3,812 | +29 | 82.1 | +29 stars/7d; pushed 0d ago; official/reviewed source |
+| 19 | [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development) | plugin | claude | 1,611 | +396 | 82.1 | +396 stars/7d; pushed 2d ago; official/reviewed source |
+| 20 | [mcp-apps](https://github.com/modelcontextprotocol/ext-apps/tree/main/plugins/mcp-apps) | plugin | claude | 3,244 | +34 | 81.8 | +34 stars/7d; pushed 0d ago; official/reviewed source |
+| 21 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | plugin | claude | 29,385 | +2661 | 81.4 | +2661 stars/7d; new (78d) |
+| 22 | [expo](https://github.com/expo/skills/tree/main/plugins/expo) | plugin | claude | 4,407 | +64 | 81.3 | +64 stars/7d; pushed 1d ago; official/reviewed source |
+| 23 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 740 | +740 | 81.2 | +740 stars/7d; pushed 2d ago; official/reviewed source |
+| 24 | [whodb](https://github.com/clidey/whodb/tree/main/cli/external-plugin/whodb) | plugin | claude | 5,083 | +2 | 81.1 | +2 stars/7d; pushed 0d ago; official/reviewed source |
+| 25 | [socraticode](https://github.com/giancarloerra/SocratiCode) | plugin | claude, gemini-cli | 3,402 | +5 | 80.3 | +5 stars/7d; pushed 1d ago; official/reviewed source |
 
 ## New projects
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 736 | +736 | 95.2 | +736 stars/7d; pushed 1d ago; official/reviewed source |
-| 2 | [terminal-browser](https://github.com/zenbu-labs/terminal-browser) | plugin | claude | 5,372 | +149 | 89.7 | +149 stars/7d; pushed 0d ago |
-| 3 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | plugin | claude | 6,312 | +540 | 88.7 | +540 stars/7d; new (112d) |
-| 4 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 26,945 | +1500 | 82.8 | +1500 stars/7d; new (90d); pushed 0d ago |
-| 5 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | plugin | claude | 7,347 | +562 | 81.3 | +562 stars/7d; new (21d); pushed 0d ago |
-| 6 | [incident-io](https://github.com/incident-io/skills/tree/main/plugins/incident-io) | plugin | claude | 4 | +1 | 80.6 | +1 stars/7d; new (113d); pushed 1d ago |
-| 7 | [universal-modder](https://github.com/rehan-remade/universal-modder) | plugin | claude | 10,163 | +88 | 80.6 | +88 stars/7d; new (73d); pushed 0d ago |
-| 8 | [headcount](https://github.com/cbrock84/headcount) | plugin | claude | 2,628 | +34 | 80.4 | +34 stars/7d; new (106d); pushed 11d ago |
-| 9 | [pixelfx](https://github.com/patch-gg/pixelfx) | plugin | claude | 12,443 | +915 | 79.9 | +915 stars/7d; new (43d) |
-| 10 | [clipy](https://github.com/clipy-recorder/clipy) | plugin | claude | 2,635 | +619 | 79.9 | +619 stars/7d; new (20d); pushed 2d ago |
-| 11 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | plugin | claude | 28,959 | +2706 | 78.3 | +2706 stars/7d; new (77d) |
-| 12 | [hire-your-mck](https://github.com/brianlee0113/hire-your-mck) | plugin | claude | 1,255 | — | 78.3 | ~99.0 stars/day lifetime; new (36d); pushed 12d ago |
-| 13 | [openqodex](https://github.com/openqodex/openqodex) | plugin | claude | 1,632 | +77 | 78.3 | +77 stars/7d; new (71d); pushed 1d ago |
-| 14 | [synthflow](https://github.com/SynthFlowAI/AnthropicPlugin/tree/main/plugins/synthflow) | plugin | claude | 1 | +1 | 77.9 | +1 stars/7d; official/reviewed source; 3 sources |
-| 15 | [floorplan](https://github.com/haydenschmitty/floorplan) | plugin | claude | 8,055 | +369 | 77.8 | +369 stars/7d; new (46d) |
-| 16 | [rederive](https://github.com/EricJujianZou/rederive) | plugin | claude | 2,540 | +239 | 77.1 | +239 stars/7d; new (54d) |
-| 17 | [antialgorithm](https://github.com/mankidev/antialgorithm) | plugin | claude | 1,360 | +89 | 76.5 | +89 stars/7d; new (28d); pushed 10d ago |
-| 18 | [bama](https://github.com/daveebbelaar/bama) | plugin | claude | 2,259 | +107 | 76.4 | +107 stars/7d; new (49d) |
-| 19 | [animate](https://github.com/cth9191/animate) | plugin | claude | 2,942 | +137 | 76.3 | +137 stars/7d; new (70d) |
-| 20 | [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | plugin | claude | 1,297 | — | 74.9 | ~29.0 stars/day lifetime; new (19d); pushed 9d ago |
-| 21 | [clay](https://github.com/clay-run/agent-plugins/tree/main/clay) | plugin | claude | 162 | +2 | 72.3 | +2 stars/7d; pushed 1d ago; official/reviewed source |
-| 22 | [artideck](https://github.com/Innei/artideck) | plugin | claude, gemini-cli | 1,220 | +54 | 72.1 | +54 stars/7d; new (54d); pushed 0d ago |
-| 23 | [crowdstrike-falcon-fusion](https://github.com/CrowdStrike/fusion-skills) | plugin | claude, codex | 35 | +1 | 71.7 | +1 stars/7d; pushed 1d ago; official/reviewed source |
-| 24 | [altimate-code](https://github.com/AltimateAI/altimate-claude-plugin/tree/main/plugins/altimate-code) | plugin | claude | 6 | +1 | 70.9 | +1 stars/7d; pushed 1d ago; official/reviewed source |
-| 25 | [lot-map](https://github.com/alexeyw/lot-map) | plugin | claude | 1,291 | +27 | 70.3 | +27 stars/7d; new (33d); pushed 3d ago |
+| 1 | [Unity](https://github.com/Unity-Technologies/unity-agent-plugin) | plugin | claude | 740 | +740 | 95.0 | +740 stars/7d; pushed 2d ago; official/reviewed source |
+| 2 | [scroll-craft](https://github.com/nateherkai/scroll-craft) | plugin | claude | 6,357 | +556 | 88.7 | +556 stars/7d; new (113d) |
+| 3 | [floorplan](https://github.com/haydenschmitty/floorplan) | plugin | claude | 8,169 | +422 | 88.5 | +422 stars/7d; new (47d) |
+| 4 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | plugin | claude | 27,046 | +1253 | 81.4 | +1253 stars/7d; new (91d); pushed 0d ago |
+| 5 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | plugin | claude | 7,478 | +528 | 79.9 | +528 stars/7d; new (22d); pushed 0d ago |
+| 6 | [pixelfx](https://github.com/patch-gg/pixelfx) | plugin | claude | 12,640 | +897 | 78.6 | +897 stars/7d; new (44d) |
+| 7 | [altimate-code](https://github.com/AltimateAI/altimate-claude-plugin/tree/main/plugins/altimate-code) | plugin | claude | 7 | +2 | 78.5 | +2 stars/7d; pushed 2d ago; official/reviewed source |
+| 8 | [clipy](https://github.com/clipy-recorder/clipy) | plugin | claude | 2,681 | +570 | 78.4 | +570 stars/7d; new (21d); pushed 3d ago |
+| 9 | [incident-io](https://github.com/incident-io/skills/tree/main/plugins/incident-io) | plugin | claude | 4 | +1 | 77.8 | +1 stars/7d; new (114d); pushed 2d ago |
+| 10 | [headcount](https://github.com/cbrock84/headcount) | plugin | claude | 2,629 | +32 | 77.4 | +32 stars/7d; new (107d); pushed 12d ago |
+| 11 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | plugin | claude | 29,385 | +2661 | 77.0 | +2661 stars/7d; new (78d) |
+| 12 | [hire-your-mck](https://github.com/brianlee0113/hire-your-mck) | plugin | claude | 1,348 | — | 77.0 | ~93.0 stars/day lifetime; new (37d); pushed 13d ago |
+| 13 | [@repository](https://github.com/assafkip/claudemy/tree/main/@repository) | plugin | claude | 737 | +10 | 76.5 | +10 stars/7d; new (60d); pushed 3d ago |
+| 14 | [rederive](https://github.com/EricJujianZou/rederive) | plugin | claude | 2,556 | +236 | 75.7 | +236 stars/7d; new (55d) |
+| 15 | [synthflow](https://github.com/SynthFlowAI/AnthropicPlugin/tree/main/plugins/synthflow) | plugin | claude | 1 | +1 | 75.2 | +1 stars/7d; official/reviewed source; 3 sources |
+| 16 | [@repository](https://github.com/avi691/linkedin-agent-skill/tree/main/@repository) | plugin | claude | 212 | +5 | 74.2 | +5 stars/7d; new (68d) |
+| 17 | [@repository](https://github.com/pmwl0128/quark_drive_skills/tree/main/@repository) | plugin | claude | 94 | +3 | 74.1 | +3 stars/7d; pushed 0d ago |
+| 18 | [@repository](https://github.com/JinHo-von-Choi/iron-laws/tree/main/@repository) | plugin | claude | 223 | +2 | 73.8 | +2 stars/7d; new (70d); pushed 3d ago |
+| 19 | [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | plugin | claude | 1,332 | — | 73.7 | ~35.0 stars/day lifetime; new (20d); pushed 10d ago |
+| 20 | [universal-modder](https://github.com/rehan-remade/universal-modder) | plugin | claude | 10,172 | +81 | 73.5 | +81 stars/7d; new (74d); pushed 0d ago |
+| 21 | [@repository](https://github.com/lawrence3699/jev-style/tree/main/@repository) | plugin | claude | 142 | +2 | 73.3 | +2 stars/7d; new (79d) |
+| 22 | [@repository](https://github.com/trussary/vietnamese-language-skill/tree/main/@repository) | plugin | claude | 110 | +2 | 72.0 | +2 stars/7d; new (115d) |
+| 23 | [antialgorithm](https://github.com/mankidev/antialgorithm) | plugin | claude | 1,375 | +75 | 72.0 | +75 stars/7d; new (29d); pushed 0d ago |
+| 24 | [terminal-browser](https://github.com/zenbu-labs/terminal-browser) | plugin | claude | 5,389 | +110 | 72.0 | +110 stars/7d; pushed 0d ago |
+| 25 | [openqodex](https://github.com/openqodex/openqodex) | plugin | claude | 1,636 | +43 | 71.4 | +43 stars/7d; new (72d); pushed 0d ago |
 
 ## Ranking model
 
