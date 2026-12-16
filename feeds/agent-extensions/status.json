@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T05:36:45+00:00",
+  "generated_at": "2026-12-16T03:55:03+00:00",
   "items": 3856,
   "catalogs": {
     "claude-skills": 78,
@@ -10,6 +10,6 @@
   },
   "publication_schema": 2,
   "normalized": true,
-  "repositories": 2894,
+  "repositories": 2895,
   "catalog_indexes": 4
 }
