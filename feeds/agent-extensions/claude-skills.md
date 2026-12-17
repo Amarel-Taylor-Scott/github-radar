@@ -2,7 +2,7 @@
 
 Popular, high-momentum, and newly emerging Claude skills and Agent Skills-compatible SKILL.md components.
 
-_Generated 2026-12-16T19:06:04+00:00. Rankings are regenerated daily._
+_Generated 2026-12-17T15:20:49+00:00. Rankings are regenerated daily._
 
 > Momentum belongs to the GitHub repository. A skill or plugin inside a monorepo inherits that repository signal; its exact path and provenance remain in the JSON record.
 
@@ -10,22 +10,22 @@ _Generated 2026-12-16T19:06:04+00:00. Rankings are regenerated daily._
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | skill | claude, universal-agent-skill | 208,685 | +2313 | 83.3 | +2313 stars/7d; pushed 12d ago; official/reviewed source |
-| 2 | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | skill | claude, codex, universal-agent-skill | 43,922 | +951 | 76.7 | +951 stars/7d; pushed 0d ago; official/reviewed source |
+| 1 | [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | skill | claude, universal-agent-skill | 208,965 | +2593 | 82.7 | +2593 stars/7d; pushed 12d ago; official/reviewed source |
+| 2 | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | skill | claude, codex, universal-agent-skill | 44,016 | +1045 | 76.1 | +1045 stars/7d; pushed 0d ago; official/reviewed source |
 
 ## Up and coming
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | skill | claude, universal-agent-skill | 208,685 | +2313 | 76.9 | +2313 stars/7d; pushed 12d ago; official/reviewed source |
-| 2 | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | skill | claude, codex, universal-agent-skill | 43,922 | +951 | 71.8 | +951 stars/7d; pushed 0d ago; official/reviewed source |
+| 1 | [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | skill | claude, universal-agent-skill | 208,965 | +2593 | 76.3 | +2593 stars/7d; pushed 12d ago; official/reviewed source |
+| 2 | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | skill | claude, codex, universal-agent-skill | 44,016 | +1045 | 71.2 | +1045 stars/7d; pushed 0d ago; official/reviewed source |
 
 ## Most popular
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | skill | claude, universal-agent-skill | 208,685 | +2313 | 92.0 | +2313 stars/7d; pushed 12d ago; official/reviewed source |
-| 2 | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | skill | claude, codex, universal-agent-skill | 43,922 | +951 | 90.6 | +951 stars/7d; pushed 0d ago; official/reviewed source |
+| 1 | [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | skill | claude, universal-agent-skill | 208,965 | +2593 | 91.7 | +2593 stars/7d; pushed 12d ago; official/reviewed source |
+| 2 | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | skill | claude, codex, universal-agent-skill | 44,016 | +1045 | 90.4 | +1045 stars/7d; pushed 0d ago; official/reviewed source |
 
 ## New projects
 
