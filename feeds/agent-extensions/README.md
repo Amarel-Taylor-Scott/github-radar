@@ -1,12 +1,12 @@
 # Agent Extension Radar
 
-_Generated 2026-12-19T14:35:39+00:00._
+_Generated 2026-12-20T14:47:42+00:00._
 
 One discovery engine publishes four focused catalogs. Each catalog includes high-momentum, rising, popular, and new leaderboards.
 
 | Catalog | Items | Description |
 |:--------|------:|:------------|
-| [Claude Skills Radar](claude-skills.md) | 20 | Popular, high-momentum, and newly emerging Claude skills and Agent Skills-compatible SKILL.md components. |
+| [Claude Skills Radar](claude-skills.md) | 78 | Popular, high-momentum, and newly emerging Claude skills and Agent Skills-compatible SKILL.md components. |
 | [Claude Tools Radar](claude-tools.md) | 127 | MCP servers and evidence-backed tool integrations that expand what Claude agents can do. |
-| [Claude Plugins Radar](claude-plugins.md) | 2,588 | Claude Code and Claude Cowork plugins discovered through official, reviewed-community, and manifest-backed GitHub sources. |
-| [Agent Extensions Radar](agent-extensions.md) | 3,796 | Cross-ecosystem skills, plugins, tools, and frameworks for Claude, Codex, Gemini CLI, OpenCode, and other agents. |
+| [Claude Plugins Radar](claude-plugins.md) | 2,532 | Claude Code and Claude Cowork plugins discovered through official, reviewed-community, and manifest-backed GitHub sources. |
+| [Agent Extensions Radar](agent-extensions.md) | 3,799 | Cross-ecosystem skills, plugins, tools, and frameworks for Claude, Codex, Gemini CLI, OpenCode, and other agents. |
