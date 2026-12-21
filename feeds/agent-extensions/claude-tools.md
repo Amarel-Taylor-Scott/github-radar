@@ -2,7 +2,7 @@
 
 MCP servers and evidence-backed tool integrations that expand what Claude agents can do.
 
-_Generated 2026-12-20T14:47:42+00:00. Rankings are regenerated daily._
+_Generated 2026-12-21T18:10:23+00:00. Rankings are regenerated daily._
 
 > Momentum belongs to the GitHub repository. A skill or plugin inside a monorepo inherits that repository signal; its exact path and provenance remain in the JSON record.
 
@@ -10,112 +10,113 @@ _Generated 2026-12-20T14:47:42+00:00. Rankings are regenerated daily._
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | tool | claude, codex, mcp | 86,058 | +86058 | 93.7 | +86058 stars/7d; pushed 0d ago |
-| 2 | [context-mode](https://github.com/mksglu/context-mode) | tool | claude, codex, mcp | 43,091 | +5184 | 87.3 | +5184 stars/7d; pushed 0d ago |
-| 3 | [worldmonitor](https://github.com/koala73/worldmonitor) | tool | claude, codex, mcp | 95,841 | +2313 | 84.8 | +2313 stars/7d; pushed 0d ago; 2 sources |
-| 4 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | tool | claude, codex, mcp | 18,041 | +1808 | 83.3 | +1808 stars/7d; new (108d); pushed 1d ago |
-| 5 | [dbx](https://github.com/t8y2/dbx) | tool | claude, codex, mcp | 34,029 | +928 | 83.0 | +928 stars/7d; pushed 0d ago |
-| 6 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | tool | claude, codex, mcp | 21,708 | +1184 | 82.9 | +1184 stars/7d; pushed 1d ago; 2 sources |
-| 7 | [AiToEarn](https://github.com/yikart/AiToEarn) | tool | claude, codex, mcp | 30,619 | +1355 | 81.9 | +1355 stars/7d; pushed 2d ago |
-| 8 | [headroom](https://github.com/headroomlabs-ai/headroom) | tool | claude, codex, mcp | 82,369 | +389 | 81.5 | +389 stars/7d; pushed 0d ago |
-| 9 | [context7](https://github.com/upstash/context7) | tool | claude, codex, mcp | 66,723 | +412 | 81.4 | +412 stars/7d; pushed 1d ago |
-| 10 | [TREK](https://github.com/liketrek/TREK) | tool | claude, codex, mcp | 16,461 | +186 | 81.4 | +186 stars/7d; pushed 0d ago; 2 sources |
-| 11 | [nanobot](https://github.com/HKUDS/nanobot) | tool | claude, codex, mcp | 50,887 | +162 | 81.4 | +162 stars/7d; pushed 0d ago |
-| 12 | [openshorts](https://github.com/mutonby/openshorts) | tool | claude, codex, mcp | 10,708 | +211 | 81.3 | +211 stars/7d; pushed 0d ago; 2 sources |
-| 13 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | tool | claude, codex, mcp | 14,566 | +218 | 81.2 | +218 stars/7d; pushed 0d ago |
-| 14 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | tool | claude, codex, mcp | 29,067 | +104 | 81.0 | +104 stars/7d; pushed 0d ago; 2 sources |
-| 15 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | tool | claude, codex, mcp | 40,245 | +1650 | 80.9 | +1650 stars/7d; pushed 4d ago |
-| 16 | [editor](https://github.com/pascalorg/editor) | tool | claude, codex, mcp | 26,414 | +232 | 80.7 | +232 stars/7d; pushed 1d ago |
-| 17 | [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | tool | claude, codex, mcp | 16,124 | +99 | 80.4 | +99 stars/7d; pushed 0d ago |
-| 18 | [n8n](https://github.com/n8n-io/n8n) | tool | claude, codex, mcp | 214,753 | +790 | 80.4 | +790 stars/7d; pushed 0d ago |
-| 19 | [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | tool | claude, codex, mcp | 17,913 | +58 | 80.3 | +58 stars/7d; pushed 0d ago; 2 sources |
-| 20 | [MaxKB](https://github.com/1Panel-dev/MaxKB) | tool | claude, codex, mcp | 23,618 | +315 | 80.2 | +315 stars/7d; pushed 2d ago |
-| 21 | [activepieces](https://github.com/activepieces/activepieces) | tool | claude, codex, mcp | 26,213 | +167 | 79.9 | +167 stars/7d; pushed 0d ago; 2 sources |
-| 22 | [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | tool | claude, codex, mcp | 25,204 | +66 | 79.9 | +66 stars/7d; pushed 0d ago |
-| 23 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | tool | claude, codex, mcp | 31,255 | +98 | 79.9 | +98 stars/7d; pushed 1d ago |
-| 24 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | tool | claude, codex, mcp | 99,397 | +288 | 78.8 | +288 stars/7d; pushed 3d ago |
-| 25 | [bifrost](https://github.com/maximhq/bifrost) | tool | claude, codex, mcp | 10,557 | +169 | 78.3 | +169 stars/7d; pushed 0d ago |
+| 1 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | tool | claude, codex, mcp | 86,425 | +86425 | 93.7 | +86425 stars/7d; pushed 0d ago |
+| 2 | [sculta](https://github.com/wrong-nebula/sculta) | tool | claude, codex, mcp | 35,088 | +11631 | 90.0 | +11631 stars/7d; new (19d); pushed 0d ago |
+| 3 | [context-mode](https://github.com/mksglu/context-mode) | tool | claude, codex, mcp | 43,626 | +4587 | 87.3 | +4587 stars/7d; pushed 0d ago |
+| 4 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | tool | claude, codex, mcp | 40,498 | +1706 | 84.1 | +1706 stars/7d; pushed 0d ago |
+| 5 | [AiToEarn](https://github.com/yikart/AiToEarn) | tool | claude, codex, mcp | 30,785 | +1495 | 84.0 | +1495 stars/7d; pushed 0d ago |
+| 6 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | tool | claude, codex, mcp | 21,872 | +1216 | 83.9 | +1216 stars/7d; pushed 0d ago; 2 sources |
+| 7 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | tool | claude, codex, mcp | 18,342 | +1889 | 83.3 | +1889 stars/7d; new (109d); pushed 2d ago |
+| 8 | [dbx](https://github.com/t8y2/dbx) | tool | claude, codex, mcp | 34,190 | +1051 | 83.3 | +1051 stars/7d; pushed 0d ago |
+| 9 | [context7](https://github.com/upstash/context7) | tool | claude, codex, mcp | 66,779 | +414 | 82.2 | +414 stars/7d; pushed 0d ago |
+| 10 | [editor](https://github.com/pascalorg/editor) | tool | claude, codex, mcp | 26,609 | +402 | 82.2 | +402 stars/7d; pushed 0d ago |
+| 11 | [MaxKB](https://github.com/1Panel-dev/MaxKB) | tool | claude, codex, mcp | 23,693 | +390 | 82.2 | +390 stars/7d; pushed 0d ago |
+| 12 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | tool | claude, codex, mcp | 50,237 | +251 | 82.0 | +251 stars/7d; pushed 0d ago; 2 sources |
+| 13 | [nanobot](https://github.com/HKUDS/nanobot) | tool | claude, codex, mcp | 50,916 | +177 | 81.7 | +177 stars/7d; pushed 0d ago |
+| 14 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | tool | claude, codex, mcp | 14,597 | +232 | 81.7 | +232 stars/7d; pushed 0d ago |
+| 15 | [headroom](https://github.com/headroomlabs-ai/headroom) | tool | claude, codex, mcp | 82,427 | +394 | 81.7 | +394 stars/7d; pushed 0d ago |
+| 16 | [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | tool | claude, codex, mcp | 21,141 | +327 | 81.5 | +327 stars/7d; pushed 0d ago |
+| 17 | [gemini-cli](https://github.com/google-gemini/gemini-cli) | tool | claude, codex, mcp | 110,160 | +213 | 81.5 | +213 stars/7d; pushed 0d ago |
+| 18 | [TREK](https://github.com/liketrek/TREK) | tool | claude, codex, mcp | 16,494 | +190 | 81.1 | +190 stars/7d; pushed 1d ago; 2 sources |
+| 19 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | tool | claude, codex, mcp | 41,306 | +315 | 81.0 | +315 stars/7d; pushed 0d ago |
+| 20 | [n8n](https://github.com/n8n-io/n8n) | tool | claude, codex, mcp | 214,858 | +806 | 80.8 | +806 stars/7d; pushed 0d ago |
+| 21 | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | tool | claude, codex, mcp | 37,652 | +116 | 80.8 | +116 stars/7d; pushed 0d ago; 2 sources |
+| 22 | [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | tool | claude, codex, mcp | 16,139 | +115 | 80.8 | +115 stars/7d; pushed 0d ago |
+| 23 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | tool | claude, codex, mcp | 29,074 | +95 | 80.7 | +95 stars/7d; pushed 0d ago; 2 sources |
+| 24 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | tool | claude, codex, mcp | 23,436 | +57 | 80.5 | +57 stars/7d; pushed 0d ago; 2 sources |
+| 25 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | tool | claude, codex, mcp | 46,769 | +176 | 80.5 | +176 stars/7d; pushed 2d ago |
 
 ## Up and coming
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | tool | claude, codex, mcp | 86,058 | +86058 | 89.7 | +86058 stars/7d; pushed 0d ago |
-| 2 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | tool | claude, codex, mcp | 18,041 | +1808 | 84.7 | +1808 stars/7d; new (108d); pushed 1d ago |
-| 3 | [context-mode](https://github.com/mksglu/context-mode) | tool | claude, codex, mcp | 43,091 | +5184 | 84.6 | +5184 stars/7d; pushed 0d ago |
-| 4 | [dbx](https://github.com/t8y2/dbx) | tool | claude, codex, mcp | 34,029 | +928 | 83.8 | +928 stars/7d; pushed 0d ago |
-| 5 | [TREK](https://github.com/liketrek/TREK) | tool | claude, codex, mcp | 16,461 | +186 | 81.0 | +186 stars/7d; pushed 0d ago; 2 sources |
-| 6 | [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | tool | claude, codex, mcp | 13,018 | +1239 | 80.9 | +1239 stars/7d; new (112d) |
-| 7 | [worldmonitor](https://github.com/koala73/worldmonitor) | tool | claude, codex, mcp | 95,841 | +2313 | 80.8 | +2313 stars/7d; pushed 0d ago; 2 sources |
-| 8 | [skills](https://github.com/scenario-labs/skills) | tool | claude, codex, mcp | 5,260 | +208 | 80.6 | +208 stars/7d; pushed 0d ago |
-| 9 | [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) | tool | claude, codex, mcp | 9,781 | +739 | 79.5 | +739 stars/7d; 3 sources |
-| 10 | [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) | tool | claude, codex, mcp | 3,425 | +236 | 79.3 | +236 stars/7d; pushed 0d ago |
-| 11 | [sculta](https://github.com/wrong-nebula/sculta) | tool | claude, codex, mcp | 33,726 | +14114 | 79.0 | +14114 stars/7d; new (17d); pushed 5d ago |
-| 12 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | tool | claude, codex, mcp | 21,708 | +1184 | 78.4 | +1184 stars/7d; pushed 1d ago; 2 sources |
-| 13 | [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | tool | claude, codex, mcp | 21,090 | +305 | 78.3 | +305 stars/7d; pushed 5d ago |
-| 14 | [nanobot](https://github.com/HKUDS/nanobot) | tool | claude, codex, mcp | 50,887 | +162 | 78.0 | +162 stars/7d; pushed 0d ago |
-| 15 | [headroom](https://github.com/headroomlabs-ai/headroom) | tool | claude, codex, mcp | 82,369 | +389 | 77.8 | +389 stars/7d; pushed 0d ago |
-| 16 | [openshorts](https://github.com/mutonby/openshorts) | tool | claude, codex, mcp | 10,708 | +211 | 77.8 | +211 stars/7d; pushed 0d ago; 2 sources |
-| 17 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | tool | claude, codex, mcp | 14,566 | +218 | 77.8 | +218 stars/7d; pushed 0d ago |
-| 18 | [AiToEarn](https://github.com/yikart/AiToEarn) | tool | claude, codex, mcp | 30,619 | +1355 | 77.7 | +1355 stars/7d; pushed 2d ago |
-| 19 | [wigolo](https://github.com/KnockOutEZ/wigolo) | tool | claude, codex, mcp | 5,731 | +123 | 77.7 | +123 stars/7d; pushed 0d ago |
-| 20 | [context7](https://github.com/upstash/context7) | tool | claude, codex, mcp | 66,723 | +412 | 76.9 | +412 stars/7d; pushed 1d ago |
-| 21 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | tool | claude, codex, mcp | 40,245 | +1650 | 76.9 | +1650 stars/7d; pushed 4d ago |
-| 22 | [editor](https://github.com/pascalorg/editor) | tool | claude, codex, mcp | 26,414 | +232 | 76.9 | +232 stars/7d; pushed 1d ago |
-| 23 | [open-connector](https://github.com/oomol-lab/open-connector) | tool | claude, codex, mcp | 6,422 | +39 | 76.7 | +39 stars/7d; pushed 0d ago |
-| 24 | [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) | tool | claude, codex, mcp | 7,794 | +21 | 76.7 | +21 stars/7d; new (114d); pushed 9d ago |
-| 25 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | tool | claude, codex, mcp | 29,067 | +104 | 76.3 | +104 stars/7d; pushed 0d ago; 2 sources |
+| 1 | [sculta](https://github.com/wrong-nebula/sculta) | tool | claude, codex, mcp | 35,088 | +11631 | 91.1 | +11631 stars/7d; new (19d); pushed 0d ago |
+| 2 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | tool | claude, codex, mcp | 86,425 | +86425 | 89.9 | +86425 stars/7d; pushed 0d ago |
+| 3 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | tool | claude, codex, mcp | 18,342 | +1889 | 84.8 | +1889 stars/7d; new (109d); pushed 2d ago |
+| 4 | [context-mode](https://github.com/mksglu/context-mode) | tool | claude, codex, mcp | 43,626 | +4587 | 84.7 | +4587 stars/7d; pushed 0d ago |
+| 5 | [dbx](https://github.com/t8y2/dbx) | tool | claude, codex, mcp | 34,190 | +1051 | 84.0 | +1051 stars/7d; pushed 0d ago |
+| 6 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | tool | claude, codex, mcp | 8,131 | +653 | 82.9 | +653 stars/7d; new (30d); pushed 0d ago |
+| 7 | [skills](https://github.com/scenario-labs/skills) | tool | claude, codex, mcp | 5,539 | +472 | 81.7 | +472 stars/7d; pushed 1d ago |
+| 8 | [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | tool | claude, codex, mcp | 13,086 | +1303 | 81.3 | +1303 stars/7d; new (113d) |
+| 9 | [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | tool | claude, codex, mcp | 21,141 | +327 | 81.1 | +327 stars/7d; pushed 0d ago |
+| 10 | [api-anything](https://github.com/goodnight000/api-anything) | tool | claude, codex, mcp | 4,609 | +158 | 80.9 | +158 stars/7d; new (85d); pushed 0d ago |
+| 11 | [TREK](https://github.com/liketrek/TREK) | tool | claude, codex, mcp | 16,494 | +190 | 80.8 | +190 stars/7d; pushed 1d ago; 2 sources |
+| 12 | [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) | tool | claude, codex, mcp | 9,822 | +778 | 79.9 | +778 stars/7d; 3 sources |
+| 13 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | tool | claude, codex, mcp | 40,498 | +1706 | 79.6 | +1706 stars/7d; pushed 0d ago |
+| 14 | [AiToEarn](https://github.com/yikart/AiToEarn) | tool | claude, codex, mcp | 30,785 | +1495 | 79.6 | +1495 stars/7d; pushed 0d ago |
+| 15 | [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) | tool | claude, codex, mcp | 3,461 | +253 | 79.5 | +253 stars/7d; pushed 1d ago |
+| 16 | [awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | tool | claude, codex, mcp | 9,321 | +70 | 79.5 | +70 stars/7d; pushed 0d ago |
+| 17 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | tool | claude, codex, mcp | 21,872 | +1216 | 79.4 | +1216 stars/7d; pushed 0d ago; 2 sources |
+| 18 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | tool | claude, codex, mcp | 50,237 | +251 | 79.0 | +251 stars/7d; pushed 0d ago; 2 sources |
+| 19 | [nanobot](https://github.com/HKUDS/nanobot) | tool | claude, codex, mcp | 50,916 | +177 | 78.5 | +177 stars/7d; pushed 0d ago |
+| 20 | [editor](https://github.com/pascalorg/editor) | tool | claude, codex, mcp | 26,609 | +402 | 78.5 | +402 stars/7d; pushed 0d ago |
+| 21 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | tool | claude, codex, mcp | 14,597 | +232 | 78.4 | +232 stars/7d; pushed 0d ago |
+| 22 | [headroom](https://github.com/headroomlabs-ai/headroom) | tool | claude, codex, mcp | 82,427 | +394 | 78.2 | +394 stars/7d; pushed 0d ago |
+| 23 | [context7](https://github.com/upstash/context7) | tool | claude, codex, mcp | 66,779 | +414 | 77.8 | +414 stars/7d; pushed 0d ago |
+| 24 | [MaxKB](https://github.com/1Panel-dev/MaxKB) | tool | claude, codex, mcp | 23,693 | +390 | 77.7 | +390 stars/7d; pushed 0d ago |
+| 25 | [wigolo](https://github.com/KnockOutEZ/wigolo) | tool | claude, codex, mcp | 5,732 | +115 | 77.6 | +115 stars/7d; pushed 0d ago |
 
 ## Most popular
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | tool | claude, codex, mcp | 86,058 | +86058 | 92.7 | +86058 stars/7d; pushed 0d ago |
-| 2 | [worldmonitor](https://github.com/koala73/worldmonitor) | tool | claude, codex, mcp | 95,841 | +2313 | 91.5 | +2313 stars/7d; pushed 0d ago; 2 sources |
-| 3 | [Scrapling](https://github.com/D4Vinci/Scrapling) | tool | claude, codex, mcp | 110,033 | +856 | 90.9 | +856 stars/7d; pushed 0d ago |
-| 4 | [ruflo](https://github.com/ruvnet/ruflo) | tool | claude, codex, mcp | 84,803 | +619 | 90.7 | +619 stars/7d; pushed 0d ago |
-| 5 | [gemini-cli](https://github.com/google-gemini/gemini-cli) | tool | claude, codex, mcp | 110,133 | +207 | 90.5 | +207 stars/7d; pushed 0d ago |
-| 6 | [nanobot](https://github.com/HKUDS/nanobot) | tool | claude, codex, mcp | 50,887 | +162 | 90.1 | +162 stars/7d; pushed 0d ago |
-| 7 | [headroom](https://github.com/headroomlabs-ai/headroom) | tool | claude, codex, mcp | 82,369 | +389 | 89.9 | +389 stars/7d; pushed 0d ago |
-| 8 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | tool | claude, codex, mcp | 50,195 | +242 | 89.8 | +242 stars/7d; pushed 0d ago; 2 sources |
-| 9 | [github-mcp-server](https://github.com/github/github-mcp-server) | tool | claude, codex, mcp | 35,426 | +197 | 89.6 | +197 stars/7d; pushed 0d ago; 2 sources |
-| 10 | [autoclip](https://github.com/zhouxiaoka/autoclip) | tool | claude, codex, mcp | 24,670 | +710 | 89.2 | +710 stars/7d; pushed 0d ago; 2 sources |
-| 11 | [context7](https://github.com/upstash/context7) | tool | claude, codex, mcp | 66,723 | +412 | 89.2 | +412 stars/7d; pushed 1d ago |
-| 12 | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | tool | claude, codex, mcp | 37,639 | +117 | 89.1 | +117 stars/7d; pushed 0d ago; 2 sources |
-| 13 | [xerj](https://github.com/xerj-org/xerj) | tool | claude, codex, mcp | 27,846 | +886 | 89.0 | +886 stars/7d; pushed 0d ago; 3 sources |
-| 14 | [Concat](https://github.com/jub0t/Concat) | tool | claude, codex, mcp | 28,676 | +1790 | 88.9 | +1790 stars/7d; new (116d); pushed 0d ago |
-| 15 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | tool | claude, codex, mcp | 29,067 | +104 | 88.7 | +104 stars/7d; pushed 0d ago; 2 sources |
-| 16 | [dbx](https://github.com/t8y2/dbx) | tool | claude, codex, mcp | 34,029 | +928 | 88.5 | +928 stars/7d; pushed 0d ago |
-| 17 | [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | tool | claude, codex, mcp | 17,913 | +58 | 88.4 | +58 stars/7d; pushed 0d ago; 2 sources |
-| 18 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | tool | claude, codex, mcp | 46,741 | +162 | 88.2 | +162 stars/7d; pushed 1d ago |
-| 19 | [TREK](https://github.com/liketrek/TREK) | tool | claude, codex, mcp | 16,461 | +186 | 88.1 | +186 stars/7d; pushed 0d ago; 2 sources |
-| 20 | [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | tool | claude, codex, mcp | 25,204 | +66 | 88.0 | +66 stars/7d; pushed 0d ago |
-| 21 | [openshorts](https://github.com/mutonby/openshorts) | tool | claude, codex, mcp | 10,708 | +211 | 87.9 | +211 stars/7d; pushed 0d ago; 2 sources |
-| 22 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | tool | claude, codex, mcp | 18,041 | +1808 | 87.8 | +1808 stars/7d; new (108d); pushed 1d ago |
-| 23 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | tool | claude, codex, mcp | 17,816 | +133 | 87.8 | +133 stars/7d; pushed 0d ago |
-| 24 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | tool | claude, codex, mcp | 14,566 | +218 | 87.8 | +218 stars/7d; pushed 0d ago |
-| 25 | [FunASR](https://github.com/modelscope/FunASR) | tool | claude, codex, mcp | 21,348 | +59 | 87.7 | +59 stars/7d; pushed 0d ago |
+| 1 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | tool | claude, codex, mcp | 86,425 | +86425 | 92.8 | +86425 stars/7d; pushed 0d ago |
+| 2 | [worldmonitor](https://github.com/koala73/worldmonitor) | tool | claude, codex, mcp | 95,931 | +1784 | 91.6 | +1784 stars/7d; pushed 0d ago; 2 sources |
+| 3 | [Scrapling](https://github.com/D4Vinci/Scrapling) | tool | claude, codex, mcp | 110,169 | +860 | 91.0 | +860 stars/7d; pushed 0d ago |
+| 4 | [ruflo](https://github.com/ruvnet/ruflo) | tool | claude, codex, mcp | 84,872 | +607 | 90.8 | +607 stars/7d; pushed 0d ago |
+| 5 | [gemini-cli](https://github.com/google-gemini/gemini-cli) | tool | claude, codex, mcp | 110,160 | +213 | 90.5 | +213 stars/7d; pushed 0d ago |
+| 6 | [sculta](https://github.com/wrong-nebula/sculta) | tool | claude, codex, mcp | 35,088 | +11631 | 90.5 | +11631 stars/7d; new (19d); pushed 0d ago |
+| 7 | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | tool | claude, codex, mcp | 64,033 | +465 | 90.3 | +465 stars/7d; pushed 0d ago |
+| 8 | [context7](https://github.com/upstash/context7) | tool | claude, codex, mcp | 66,779 | +414 | 90.2 | +414 stars/7d; pushed 0d ago |
+| 9 | [nanobot](https://github.com/HKUDS/nanobot) | tool | claude, codex, mcp | 50,916 | +177 | 90.2 | +177 stars/7d; pushed 0d ago |
+| 10 | [headroom](https://github.com/headroomlabs-ai/headroom) | tool | claude, codex, mcp | 82,427 | +394 | 90.0 | +394 stars/7d; pushed 0d ago |
+| 11 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | tool | claude, codex, mcp | 50,237 | +251 | 89.9 | +251 stars/7d; pushed 0d ago; 2 sources |
+| 12 | [github-mcp-server](https://github.com/github/github-mcp-server) | tool | claude, codex, mcp | 35,450 | +196 | 89.7 | +196 stars/7d; pushed 0d ago; 2 sources |
+| 13 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | tool | claude, codex, mcp | 40,498 | +1706 | 89.6 | +1706 stars/7d; pushed 0d ago |
+| 14 | [autoclip](https://github.com/zhouxiaoka/autoclip) | tool | claude, codex, mcp | 24,767 | +694 | 89.3 | +694 stars/7d; pushed 0d ago; 2 sources |
+| 15 | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | tool | claude, codex, mcp | 37,652 | +116 | 89.2 | +116 stars/7d; pushed 0d ago; 2 sources |
+| 16 | [xerj](https://github.com/xerj-org/xerj) | tool | claude, codex, mcp | 28,023 | +878 | 89.2 | +878 stars/7d; pushed 0d ago; 3 sources |
+| 17 | [AiToEarn](https://github.com/yikart/AiToEarn) | tool | claude, codex, mcp | 30,785 | +1495 | 89.2 | +1495 stars/7d; pushed 0d ago |
+| 18 | [Concat](https://github.com/jub0t/Concat) | tool | claude, codex, mcp | 28,938 | +1753 | 89.0 | +1753 stars/7d; new (117d); pushed 0d ago |
+| 19 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | tool | claude, codex, mcp | 29,074 | +95 | 88.8 | +95 stars/7d; pushed 0d ago; 2 sources |
+| 20 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | tool | claude, codex, mcp | 21,872 | +1216 | 88.7 | +1216 stars/7d; pushed 0d ago; 2 sources |
+| 21 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | tool | claude, codex, mcp | 41,306 | +315 | 88.7 | +315 stars/7d; pushed 0d ago |
+| 22 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | tool | claude, codex, mcp | 23,436 | +57 | 88.6 | +57 stars/7d; pushed 0d ago; 2 sources |
+| 23 | [dbx](https://github.com/t8y2/dbx) | tool | claude, codex, mcp | 34,190 | +1051 | 88.6 | +1051 stars/7d; pushed 0d ago |
+| 24 | [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | tool | claude, codex, mcp | 17,918 | +60 | 88.5 | +60 stars/7d; pushed 0d ago; 2 sources |
+| 25 | [editor](https://github.com/pascalorg/editor) | tool | claude, codex, mcp | 26,609 | +402 | 88.5 | +402 stars/7d; pushed 0d ago |
 
 ## New projects
 
 | # | Extension | Kind | Platforms | Stars | Δ7d | Score | Why it surfaced |
 |--:|:----------|:-----|:----------|------:|----:|------:|:-----------------|
-| 1 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | tool | claude, codex, mcp | 18,041 | +1808 | 84.7 | +1808 stars/7d; new (108d); pushed 1d ago |
-| 2 | [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | tool | claude, codex, mcp | 13,018 | +1239 | 80.9 | +1239 stars/7d; new (112d) |
-| 3 | [skills](https://github.com/scenario-labs/skills) | tool | claude, codex, mcp | 5,260 | +208 | 80.6 | +208 stars/7d; pushed 0d ago |
-| 4 | [sculta](https://github.com/wrong-nebula/sculta) | tool | claude, codex, mcp | 33,726 | +14114 | 79.0 | +14114 stars/7d; new (17d); pushed 5d ago |
-| 5 | [open-connector](https://github.com/oomol-lab/open-connector) | tool | claude, codex, mcp | 6,422 | +39 | 76.7 | +39 stars/7d; pushed 0d ago |
-| 6 | [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) | tool | claude, codex, mcp | 7,794 | +21 | 76.7 | +21 stars/7d; new (114d); pushed 9d ago |
-| 7 | [Concat](https://github.com/jub0t/Concat) | tool | claude, codex, mcp | 28,676 | +1790 | 75.5 | +1790 stars/7d; new (116d); pushed 0d ago |
-| 8 | [xerj](https://github.com/xerj-org/xerj) | tool | claude, codex, mcp | 27,846 | +886 | 75.3 | +886 stars/7d; pushed 0d ago; 3 sources |
-| 9 | [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | tool | claude, codex, mcp | 10,948 | — | 74.2 | ~163.0 stars/day lifetime; new (23d); pushed 0d ago |
-| 10 | [agy-fast](https://github.com/INK-Q/agy-fast) | tool | claude, codex, mcp | 6,025 | +511 | 73.0 | +511 stars/7d; new (31d); pushed 0d ago |
-| 11 | [bla](https://github.com/qybaihe/bla) | tool | claude, codex, mcp | 9,023 | +286 | 72.4 | +286 stars/7d; new (56d); pushed 0d ago |
-| 12 | [api-anything](https://github.com/goodnight000/api-anything) | tool | claude, codex, mcp | 4,574 | +137 | 72.1 | +137 stars/7d; new (84d); pushed 0d ago |
-| 13 | [Trail-Code](https://github.com/trailhq/Trail-Code) | tool | claude, codex, mcp | 11,849 | +71 | 71.5 | +71 stars/7d; pushed 0d ago |
-| 14 | [vapi-network](https://github.com/vAPI-Network/vapi-network) | tool | claude, codex, mcp | 6,698 | +175 | 70.1 | +175 stars/7d; new (79d); pushed 3d ago |
-| 15 | [appllama-skills](https://github.com/Appllama/appllama-skills) | tool | claude, codex, mcp | 6,268 | +168 | 69.3 | +168 stars/7d |
-| 16 | [aoci-code](https://github.com/aoci-spec/aoci-code) | tool | claude, codex, mcp | 3,343 | +27 | 68.3 | +27 stars/7d; pushed 0d ago |
+| 1 | [sculta](https://github.com/wrong-nebula/sculta) | tool | claude, codex, mcp | 35,088 | +11631 | 91.1 | +11631 stars/7d; new (19d); pushed 0d ago |
+| 2 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | tool | claude, codex, mcp | 18,342 | +1889 | 84.8 | +1889 stars/7d; new (109d); pushed 2d ago |
+| 3 | [fast-anything](https://github.com/EL4CTEO/fast-anything) | tool | claude, codex, mcp | 8,131 | +653 | 82.9 | +653 stars/7d; new (30d); pushed 0d ago |
+| 4 | [skills](https://github.com/scenario-labs/skills) | tool | claude, codex, mcp | 5,539 | +472 | 81.7 | +472 stars/7d; pushed 1d ago |
+| 5 | [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | tool | claude, codex, mcp | 13,086 | +1303 | 81.3 | +1303 stars/7d; new (113d) |
+| 6 | [api-anything](https://github.com/goodnight000/api-anything) | tool | claude, codex, mcp | 4,609 | +158 | 80.9 | +158 stars/7d; new (85d); pushed 0d ago |
+| 7 | [open-connector](https://github.com/oomol-lab/open-connector) | tool | claude, codex, mcp | 6,430 | +46 | 77.2 | +46 stars/7d; pushed 0d ago |
+| 8 | [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) | tool | claude, codex, mcp | 7,798 | +25 | 77.0 | +25 stars/7d; new (115d); pushed 10d ago |
+| 9 | [Concat](https://github.com/jub0t/Concat) | tool | claude, codex, mcp | 28,938 | +1753 | 75.4 | +1753 stars/7d; new (117d); pushed 0d ago |
+| 10 | [xerj](https://github.com/xerj-org/xerj) | tool | claude, codex, mcp | 28,023 | +878 | 75.2 | +878 stars/7d; pushed 0d ago; 3 sources |
+| 11 | [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | tool | claude, codex, mcp | 11,169 | — | 74.6 | ~221.0 stars/day lifetime; new (25d); pushed 0d ago |
+| 12 | [agy-fast](https://github.com/INK-Q/agy-fast) | tool | claude, codex, mcp | 6,119 | +553 | 73.7 | +553 stars/7d; new (32d); pushed 0d ago |
+| 13 | [bla](https://github.com/qybaihe/bla) | tool | claude, codex, mcp | 9,075 | +289 | 72.3 | +289 stars/7d; new (57d); pushed 0d ago |
+| 14 | [vapi-network](https://github.com/vAPI-Network/vapi-network) | tool | claude, codex, mcp | 6,726 | +173 | 72.2 | +173 stars/7d; new (80d); pushed 0d ago |
+| 15 | [Trail-Code](https://github.com/trailhq/Trail-Code) | tool | claude, codex, mcp | 11,858 | +72 | 71.4 | +72 stars/7d; pushed 0d ago |
+| 16 | [appllama-skills](https://github.com/Appllama/appllama-skills) | tool | claude, codex, mcp | 6,282 | +167 | 69.4 | +167 stars/7d |
+| 17 | [aoci-code](https://github.com/aoci-spec/aoci-code) | tool | claude, codex, mcp | 3,381 | +59 | 68.7 | +59 stars/7d; pushed 0d ago |
 
 ## Ranking model
 
