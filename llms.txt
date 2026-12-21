@@ -1,0 +1,25 @@
+# github-radar (MIT Pure-Stdlib Momentum & Evidence-Aware GitHub Discovery Engine)
+
+> Read-only, zero-dependency Python 3.10+ discovery, multi-dimensional `0-100` analog scoring, and SHA-256-verified publication engine covering fast-moving GitHub repositories, cross-agent extensions (Claude Skills, MCP Tools, Plugins, Codex, Gemini CLI, OpenCode), and 18 domain-normalized technical catalogs.
+
+## Key Artifacts
+- [README.md](README.md): Three production radar systems, 18 domain catalogs, evidence-confidence model, and CLI quickstart.
+- [SKILL.md](SKILL.md): Agent skill workflow, non-execution safety posture, and `0-100` evidence-confidence calibration table.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Information-retrieval, syndication, cryptographic manifest, and clean-room MIT attribution notice.
+- [LICENSE](LICENSE): MIT License.
+
+## Quickstart
+- Install console commands: `python3 -m pip install --no-deps --no-build-isolation .`
+- General momentum feed: `python3 -m github_radar --top 20 --format json`
+- Agent Extension Radar: `python3 scripts/run_agent_extension_radar.py --config agent_extensions.json`
+- 18-Domain Project Radar: `python3 scripts/project_radar.py --config project_radars.json`
+- Run offline unit tests (`80` tests): `python3 -m unittest discover -s tests`
+
+## Continuous 0-100 Analog Signal & Evidence Model
+- Computes catalog-normalized `0-100` scores across orthogonal dimensions (`interesting`, `momentum`, `quality`, `novelty`, `under_recognition`, `community_health`) and weights growth signals by `25% - 100%` observation confidence while keeping unmeasured deltas explicitly `null`.
+
+## Ecosystem & Hosted Org Brain
+- [Open-Core Analog Org Brain Generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Self-hosted `0-100` analog epistemic memory engine and MCP server.
+- [Live Browser Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Interactive zero-upload browser tools and calibration labs.
+- [Policy Contradiction Shield](https://teleionlabs.com/grader): Free zero-login contradiction and epistemic contention grader.
+- [Managed Multi-Workspace Analog 0-100 Org Brain](https://teleionlabs.com/pricing): Hosted multi-agent memory vaults and team plans.

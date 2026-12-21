@@ -3,7 +3,7 @@
 GitHub has **no official trending API**, so we parse the public HTML at
 ``github.com/trending`` (and ``/trending/{lang}?since=...``). The parser is a
 small, well-anchored set of regexes over the stable ``<article class="Box-row">``
-blocks — robust enough for the handful of fields we need (repo slug, language,
+blocks: robust enough for the handful of fields we need (repo slug, language,
 total stars, stars-this-period, description) without dragging in a full HTML
 library.
 
@@ -42,7 +42,7 @@ _DESC_RE = re.compile(r'<p class="col-9[^"]*"[^>]*>(.*?)</p>', re.S)
 _LANG_RE = re.compile(r'<span itemprop="programmingLanguage">([^<]+)</span>')
 # Total stars: the anchor whose href ends in /stargazers. The visible count is
 # plain text *after* the inline star <svg>, so we anchor on </svg> and grab only
-# the trailing text — anchoring on the anchor open tag would swallow the SVG's
+# the trailing text: anchoring on the anchor open tag would swallow the SVG's
 # path coordinates (full of digits) and corrupt the number.
 _STARS_RE = re.compile(
     r'href="/[^"]+?/stargazers"[^>]*>.*?</svg>\s*([\d,]+)\s*</a>', re.S
@@ -67,7 +67,7 @@ def _parse_int(raw: str) -> int:
 def parse_trending_html(content: str, source_label: str = "trending") -> list[Repo]:
     """Parse a GitHub Trending HTML page into :class:`Repo` objects.
 
-    This is pure and offline — it's the function the test suite exercises
+    This is pure and offline: it's the function the test suite exercises
     against a saved fixture. Unparseable blocks are skipped, never fatal.
     """
     repos: list[Repo] = []

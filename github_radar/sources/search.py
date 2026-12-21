@@ -71,7 +71,7 @@ class SearchSource:
 
         We issue one query per configured topic (GitHub can't OR ``topic:``
         qualifiers in a single query) and concatenate. Per-topic failures are
-        logged and skipped so a rate-limit on one query never aborts the run —
+        logged and skipped so a rate-limit on one query never aborts the run  - 
         other topics and other sources still contribute. The final dedup happens
         in the aggregator; here we just gather.
         """

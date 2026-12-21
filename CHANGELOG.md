@@ -2,7 +2,7 @@
 
 All notable source and publication-schema changes are documented here. Daily repository movement is published separately in `feeds/projects/changes.md`.
 
-## 0.2.0 — 2026-08-31
+## 0.2.0: 2026-08-31
 
 ### Added
 
@@ -26,7 +26,7 @@ All notable source and publication-schema changes are documented here. Daily rep
 - CI no longer installs optional test dependencies; the production test path is standard-library-only.
 - Third-party GitHub Actions are pinned to immutable commit SHAs.
 
-## 0.1.0 — 2026-08-31
+## 0.1.0: 2026-08-31
 
 - Initial general repository radar.
 - Four Agent Extension Radar catalogs.

@@ -4,7 +4,7 @@ Wraps ``urllib`` with the three things every github-radar source needs:
 
 * a real User-Agent and optional ``Authorization`` header (GitHub rejects
   unauthenticated requests that omit a UA),
-* rate-limit awareness — it reads ``X-RateLimit-Remaining`` / ``Retry-After``
+* rate-limit awareness: it reads ``X-RateLimit-Remaining`` / ``Retry-After``
   and backs off on ``403`` / ``429`` instead of hammering the API,
 * typed exceptions so callers can ``except FetchError`` and *continue with the
   other sources* rather than crashing the whole run.

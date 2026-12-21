@@ -1,6 +1,6 @@
 # github-radar example configuration.
 # Copy to `config.toml` and pass with `--config config.toml`.
-# Every key is optional — omit any to keep the built-in default.
+# Every key is optional: omit any to keep the built-in default.
 # CLI flags override these; these override the built-in defaults.
 
 [github_radar]
@@ -11,7 +11,7 @@ topics = ["llm", "ai", "machine-learning", "agents", "rag", "llmops", "generativ
 # Minimum stargazers for the Search API source.
 min_stars = 100
 
-# Recency window (days) for the `pushed:>` filter — only repos active this recently.
+# Recency window (days) for the `pushed:>` filter: only repos active this recently.
 window_days = 30
 
 # Optionally also require the repo was *created* within this many days

@@ -2,10 +2,10 @@
 
 `github-radar` generates four daily extension catalogs from one shared discovery, measurement, and publishing system:
 
-1. **Claude Skills Radar** — `SKILL.md` components for Claude and compatible Agent Skills implementations.
-2. **Claude Tools Radar** — MCP servers and evidence-backed tool integrations.
-3. **Claude Plugins Radar** — Claude Code and Claude Cowork plugins.
-4. **Agent Extensions Radar** — the cross-ecosystem superset for Claude, Codex, Gemini CLI, OpenCode, and other agents.
+1. **Claude Skills Radar**: `SKILL.md` components for Claude and compatible Agent Skills implementations.
+2. **Claude Tools Radar**: MCP servers and evidence-backed tool integrations.
+3. **Claude Plugins Radar**: Claude Code and Claude Cowork plugins.
+4. **Agent Extensions Radar**: the cross-ecosystem superset for Claude, Codex, Gemini CLI, OpenCode, and other agents.
 
 The implementation deliberately keeps collection logic centralized. Four independent scrapers would drift, duplicate API traffic, disagree about ranking, and require four separate repair cycles whenever an upstream file layout changes. The four public products can later be thin mirrors of this source of truth.
 
@@ -198,4 +198,4 @@ Cross-repository publication requires either a fine-grained token restricted to 
 
 ## Planned registry-native signals
 
-Issue #2 tracks the next measurement layer: skills.sh install/trending/hot data and audits, the official MCP Registry, Gemini CLI's public extension registry, OpenCode package metadata, component-level deltas, duplicate detection, and source-health warnings. These signals will supplement—not hide—the repository-level GitHub measurements.
+Issue #2 tracks the next measurement layer: skills.sh install/trending/hot data and audits, the official MCP Registry, Gemini CLI's public extension registry, OpenCode package metadata, component-level deltas, duplicate detection, and source-health warnings. These signals will supplement - not hide - the repository-level GitHub measurements.

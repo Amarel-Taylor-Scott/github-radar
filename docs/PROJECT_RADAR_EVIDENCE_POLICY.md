@@ -6,10 +6,10 @@ Project Radar is a discovery and monitoring system, not a certification service.
 
 Every published field should fit one of four classes:
 
-1. **Observed fact** — returned by GitHub or another named authoritative source at a recorded time.
-2. **Measured history** — calculated from two or more stored observations of the same repository.
-3. **Provisional estimate** — derived from currently available facts when a measurement window is not yet available.
-4. **Deterministic interpretation** — a documented score, classification, or rule-derived label based on published inputs.
+1. **Observed fact**: returned by GitHub or another named authoritative source at a recorded time.
+2. **Measured history**: calculated from two or more stored observations of the same repository.
+3. **Provisional estimate**: derived from currently available facts when a measurement window is not yet available.
+4. **Deterministic interpretation**: a documented score, classification, or rule-derived label based on published inputs.
 
 Future model-generated summaries or use-case analysis must be labeled as **generated interpretation** and kept separate from these four evidence classes.
 

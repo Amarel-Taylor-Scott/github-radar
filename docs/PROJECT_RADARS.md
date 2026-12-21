@@ -136,14 +136,14 @@ API completeness, metadata completeness, source confidence, corroboration, commu
 
 Each catalog produces:
 
-- **Most Interesting** — balanced novelty, quality, momentum, relevance, newness, under-recognition, and adoption.
-- **High Momentum** — confidence-weighted growth and freshness.
-- **Up and Coming** — rising score with project-age and popularity ceilings.
-- **High Quality** — stewardship, maintenance, adoption, relevance, and evidence completeness.
-- **Hidden Gems** — quality and novelty among comparatively under-recognized projects.
-- **Most Popular** — adoption-led ranking that still accounts for freshness and quality.
-- **New Projects** — repositories inside the configured creation window.
-- **Latest One-Day Movers** — appears only when a prior daily observation exists.
+- **Most Interesting**: balanced novelty, quality, momentum, relevance, newness, under-recognition, and adoption.
+- **High Momentum**: confidence-weighted growth and freshness.
+- **Up and Coming**: rising score with project-age and popularity ceilings.
+- **High Quality**: stewardship, maintenance, adoption, relevance, and evidence completeness.
+- **Hidden Gems**: quality and novelty among comparatively under-recognized projects.
+- **Most Popular**: adoption-led ranking that still accounts for freshness and quality.
+- **New Projects**: repositories inside the configured creation window.
+- **Latest One-Day Movers**: appears only when a prior daily observation exists.
 
 ### Aggregate diversity
 

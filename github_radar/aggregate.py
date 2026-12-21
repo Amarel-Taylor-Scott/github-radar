@@ -1,7 +1,7 @@
 """Dedup + merge across sources, then orchestrate the whole pipeline.
 
 ``merge_repos`` is the pure, testable core: given repos from every source
-(which heavily overlap — the same hot repo shows up in search *and* trending),
+(which heavily overlap: the same hot repo shows up in search *and* trending),
 collapse duplicates by case-insensitive ``full_name`` and fold their signals
 together (see :meth:`Repo.merge`).
 

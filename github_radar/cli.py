@@ -1,6 +1,6 @@
 """Command-line interface: ``python -m github_radar`` / ``github-radar``.
 
-Zero-config by default — running with no flags fetches search + trending,
+Zero-config by default: running with no flags fetches search + trending,
 ranks, and prints a Markdown digest to stdout. Every config knob is overridable
 by a flag, and a ``--config FILE`` (TOML) can pin a custom niche. The token is
 read from ``--token`` or the ``GITHUB_TOKEN`` env var, never hardcoded.

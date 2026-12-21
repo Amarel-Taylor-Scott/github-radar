@@ -1,6 +1,6 @@
 # Project Radar growth playbook
 
-Project Radar should grow through usefulness, transparency, and repeatable distribution—not artificial engagement or undisclosed placement.
+Project Radar should grow through usefulness, transparency, and repeatable distribution - not artificial engagement or undisclosed placement.
 
 ## Product surfaces
 
@@ -46,13 +46,13 @@ Recommended top-of-README elements:
 
 Generate from the normalized dataset:
 
-- **Five projects to watch this week** — high-confidence momentum plus quality and diversity;
-- **New projects before they become obvious** — novelty and under-recognition with minimum evidence thresholds;
-- **Domain movers** — one project per catalog with the strongest observed weekly change;
-- **Hidden infrastructure** — high-quality dependencies or developer tools with low catalog-local popularity;
-- **Maintainer momentum** — only after a privacy-reviewed public-activity methodology exists;
-- **Release watch** — notable new versions and release cadence changes;
-- **Open-source category maps** — graph views of projects, packages, dependencies, and use cases.
+- **Five projects to watch this week**: high-confidence momentum plus quality and diversity;
+- **New projects before they become obvious**: novelty and under-recognition with minimum evidence thresholds;
+- **Domain movers**: one project per catalog with the strongest observed weekly change;
+- **Hidden infrastructure**: high-quality dependencies or developer tools with low catalog-local popularity;
+- **Maintainer momentum**: only after a privacy-reviewed public-activity methodology exists;
+- **Release watch**: notable new versions and release cadence changes;
+- **Open-source category maps**: graph views of projects, packages, dependencies, and use cases.
 
 Generated prose must distinguish facts from interpretation and retain source provenance.
 

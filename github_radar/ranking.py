@@ -1,24 +1,24 @@
-"""Star-velocity ranking — the headline feature.
+"""Star-velocity ranking: the headline feature.
 
 The goal is "what's hot *now*", not "what has the most all-time stars". A naive
 sort by ``stargazers_count`` just lists the same handful of giants (transformers,
 tensorflow, ...) forever. Instead each repo gets a blended ``score`` in roughly
 ``[0, 100]`` combining four signals:
 
-1. **Popularity** — ``log10(stars)``. Log-scaled so a 200k-star repo doesn't
+1. **Popularity**: ``log10(stars)``. Log-scaled so a 200k-star repo doesn't
    swamp everything; an extra zero is worth a fixed bump, not 10x.
-2. **Recency / freshness** — exponential decay on *days since last push*. A repo
+2. **Recency / freshness**: exponential decay on *days since last push*. A repo
    pushed today scores ~1.0; one quiet for a month decays toward 0. This is the
    knob that lets newcomers outrank dormant giants.
-3. **Momentum** — the trending page's *stars-this-period* gain (``stars_today``),
+3. **Momentum**: the trending page's *stars-this-period* gain (``stars_today``),
    log-scaled. This is the closest free proxy for true star-velocity without
    GH Archive / BigQuery (see the README note).
-4. **Trending presence** — a flat bonus for being surfaced by the trending
+4. **Trending presence**: a flat bonus for being surfaced by the trending
    feed(s) at all, and a smaller bonus per *additional* source that
    independently surfaced the repo (cross-source corroboration).
 
 Weights are explicit and tunable via :class:`RankingWeights`. The formula is
-deliberately simple and inspectable — a YC reviewer can read it in ten seconds.
+deliberately simple and inspectable: a YC reviewer can read it in ten seconds.
 
 **GH Archive note (optional, documented, not required):** true star-velocity
 (stars/day over a trailing window) can be computed from the public GH Archive

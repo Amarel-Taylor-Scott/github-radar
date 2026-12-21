@@ -2,10 +2,10 @@
 
 These broaden the feed beyond GitHub itself:
 
-* **Hugging Face trending** (``/api/trending``) — surfaces trending models,
+* **Hugging Face trending** (``/api/trending``): surfaces trending models,
   datasets, and Spaces. We keep only entries that link to a GitHub repo (most
   Spaces and many model cards do), so they merge cleanly with the rest.
-* **arXiv cs.AI** (Atom feed) — recent AI papers. Many list a GitHub repo in
+* **arXiv cs.AI** (Atom feed): recent AI papers. Many list a GitHub repo in
   the abstract/links; we extract any ``github.com/owner/name`` reference.
 
 Both are best-effort: unreachable or shape-changed feeds log and return ``[]``.

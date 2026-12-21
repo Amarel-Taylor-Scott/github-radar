@@ -37,14 +37,13 @@ classifiers = [
     "Topic :: Software Development :: Libraries",
     "Topic :: Internet",
 ]
-# Zero runtime dependencies — everything is on the Python standard library.
+# Zero runtime dependencies: everything is on the Python standard library.
 dependencies = []
 
 [project.urls]
 Homepage = "https://github.com/Amarel-Taylor-Scott/github-radar"
-Repository = "https://github.com/Amarel-Taylor-Scott/github-radar"
 Issues = "https://github.com/Amarel-Taylor-Scott/github-radar/issues"
-Changelog = "https://github.com/Amarel-Taylor-Scott/github-radar/blob/main/CHANGELOG.md"
+Releases = "https://github.com/Amarel-Taylor-Scott/github-radar/releases"
 
 [project.scripts]
 github-radar = "github_radar.cli:main"

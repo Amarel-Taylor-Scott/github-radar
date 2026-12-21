@@ -159,11 +159,11 @@ Review flags are not allegations, security verdicts, or claims about maintainer 
 
 ## Related artifacts
 
-- `status.json` — compact run receipt;
-- `audit.json` — coverage and measurement audit;
-- `changes.json` — previous-publication comparison;
-- `review-queue.json` — manual-review candidates;
-- `manifest.json` — generated-file SHA-256 checksums;
-- `<catalog>.json` — compact per-catalog index;
-- `<catalog>.atom` — subscription feed;
-- `<catalog>.md` — human-readable leaderboards.
+- `status.json`: compact run receipt;
+- `audit.json`: coverage and measurement audit;
+- `changes.json`: previous-publication comparison;
+- `review-queue.json`: manual-review candidates;
+- `manifest.json`: generated-file SHA-256 checksums;
+- `<catalog>.json`: compact per-catalog index;
+- `<catalog>.atom`: subscription feed;
+- `<catalog>.md`: human-readable leaderboards.

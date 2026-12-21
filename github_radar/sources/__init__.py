@@ -2,7 +2,7 @@
 
 Every source is a small function/class that takes an :class:`~github_radar.http.HttpClient`
 and a :class:`~github_radar.config.Config` and returns ``list[Repo]``. Sources
-must never raise on remote failure — they log and return ``[]`` so the
+must never raise on remote failure: they log and return ``[]`` so the
 aggregator can degrade gracefully. The orchestration lives in
 :mod:`github_radar.aggregator`.
 """

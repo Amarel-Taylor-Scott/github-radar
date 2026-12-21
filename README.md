@@ -182,17 +182,17 @@ Read the [complete methodology](docs/PROJECT_RADARS.md).
 
 Each Project Radar run emits:
 
-- [`latest.json`](feeds/projects/latest.json) — normalized full dataset;
+- [`latest.json`](feeds/projects/latest.json): normalized full dataset;
 - compact catalog JSON indexes;
 - Markdown leaderboards;
-- [`history.json`](feeds/projects/history.json) — rolling observations;
-- [`status.json`](feeds/projects/status.json) — run and source-health receipt;
-- [`changes.json`](feeds/projects/changes.json) and [`changes.md`](feeds/projects/changes.md) — run-to-run additions, removals, star changes, and rank movement;
-- [`audit.json`](feeds/projects/audit.json) and [`audit.md`](feeds/projects/audit.md) — evidence coverage by catalog;
-- [`review-queue.json`](feeds/projects/review-queue.json) and [`review-queue.md`](feeds/projects/review-queue.md) — unusual or incomplete high-attention evidence;
-- [`projects.atom`](feeds/projects/projects.atom) — subscription feed;
+- [`history.json`](feeds/projects/history.json): rolling observations;
+- [`status.json`](feeds/projects/status.json): run and source-health receipt;
+- [`changes.json`](feeds/projects/changes.json) and [`changes.md`](feeds/projects/changes.md): run-to-run additions, removals, star changes, and rank movement;
+- [`audit.json`](feeds/projects/audit.json) and [`audit.md`](feeds/projects/audit.md): evidence coverage by catalog;
+- [`review-queue.json`](feeds/projects/review-queue.json) and [`review-queue.md`](feeds/projects/review-queue.md): unusual or incomplete high-attention evidence;
+- [`projects.atom`](feeds/projects/projects.atom): subscription feed;
 - Shields-compatible badge JSON under `docs/projects/badges/`;
-- [`publication-manifest.json`](feeds/projects/publication-manifest.json) — source commit, byte sizes, and SHA-256 checksums;
+- [`publication-manifest.json`](feeds/projects/publication-manifest.json): source commit, byte sizes, and SHA-256 checksums;
 - searchable static files under [`docs/projects/`](docs/projects/).
 
 The production workflow re-reads every file in the manifest and verifies its byte size and SHA-256 digest before committing.
@@ -296,6 +296,17 @@ Use the [project nomination form](.github/ISSUE_TEMPLATE/nominate-project.yml) t
 Code, catalog, methodology, and source-adapter contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 Standalone mirror repositories and the distribution flywheel are tracked in [Issue #5](https://github.com/Amarel-Taylor-Scott/github-radar/issues/5). The central repository remains the source of truth.
+
+Agent skill, LLM context, and prior-art references: [SKILL.md](SKILL.md) · [llms.txt](llms.txt) · [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
+
+---
+
+## Ecosystem, Live Browser Playgrounds & Hosted Org Brain
+
+- **Open-Core Analog Org Brain Generator:** [Amarel-Taylor-Scott/org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)
+- **Zero-Upload Browser Playgrounds:** [amarel-taylor-scott.github.io/playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)
+- **Free Zero-Login Policy Contradiction Shield:** [teleionlabs.com/grader](https://teleionlabs.com/grader)
+- **Managed Multi-Workspace Analog `0-100` Org Brain:** [teleionlabs.com/pricing](https://teleionlabs.com/pricing)
 
 ---
 

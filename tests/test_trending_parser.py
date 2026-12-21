@@ -28,7 +28,7 @@ class TrendingHtmlTests(unittest.TestCase):
 
     def test_parses_total_stars_without_corruption(self):
         """Star count must come from trailing text, not the SVG path digits."""
-        # The fixture shows 2,853 / 51,101 / 6,827 — all small, sane integers.
+        # The fixture shows 2,853 / 51,101 / 6,827: all small, sane integers.
         for repo in self.repos:
             self.assertLess(repo.stars, 10_000_000)
             self.assertGreater(repo.stars, 0)

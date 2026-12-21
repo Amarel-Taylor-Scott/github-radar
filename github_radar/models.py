@@ -81,7 +81,7 @@ class Repo:
         """Canonicalize ``owner/name`` from a slug, path, or full URL.
 
         Accepts ``owner/name``, ``/owner/name``, ``https://github.com/owner/name``
-        (with optional ``.git`` / trailing slash) and lowercases nothing — repo
+        (with optional ``.git`` / trailing slash) and lowercases nothing: repo
         names are case-sensitive on GitHub, but dedup is case-insensitive (see
         :meth:`dedup_key`).
         """
