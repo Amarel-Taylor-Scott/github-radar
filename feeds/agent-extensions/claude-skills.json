@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T16:07:19+00:00",
+  "generated_at": "2026-12-23T15:58:22+00:00",
   "catalog": {
     "id": "claude-skills",
     "title": "Claude Skills Radar",
     "description": "Popular, high-momentum, and newly emerging Claude skills and Agent Skills-compatible SKILL.md components."
   },
-  "count": 78,
+  "count": 20,
   "dataset": "latest.json",
   "filter": {
     "catalog_id": "claude-skills"
@@ -14,90 +14,16 @@
   "leaderboards": {
     "high_momentum": [
       "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills",
-      "skill:talmolab/sleap:.claude/skills/pr",
-      "skill:obneyai/orc:.claude/skills/qa",
-      "skill:llama-farm/llamafarm:.claude/skills/wt",
-      "skill:zmerlynn/manifold-csg:.claude/skills/pr",
-      "skill:kryptamine/herdr-auto-title:.claude/skills/pr",
-      "skill:buddiesofbudgie/budgie-desktop:.claude/skills/pr",
-      "skill:wellwelwel/lagune:.claude/skills/ui",
-      "skill:adamayoung/tmdb:.claude/skills/pr",
-      "skill:shift-editor/shift:.claude/skills/pr",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
-      "skill:naipaka/onepage:.claude/skills/qa",
-      "skill:zacharyfmarion/openscad-studio:.claude/skills/pr",
-      "skill:getnao/sylph:.claude/skills/x",
-      "skill:damus-io/notedeck:.claude/skills/nd",
-      "skill:wendor/teapod-stream:.claude/skills/pr",
-      "skill:finos/morphir:.claude/skills/kb",
-      "skill:bikeindex/bikebook:.claude/skills/pr",
-      "skill:vinix24/vnx-orchestration:.claude/skills/pm",
-      "skill:usk6666/yorishiro-proxy:.claude/skills/pr",
-      "skill:shugo/textbringer:.claude/skills/pr",
-      "skill:tatsh/patreon-archiver:.claude/skills/ci",
-      "skill:pinpoint-apm/pinpoint-node-agent:.claude/skills/qa",
-      "skill:consensys-incorporated/ocap-kernel:.claude/skills/pr"
+      "skill:vercel-labs/skills:skills/find-skills"
     ],
     "rising": [
       "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills",
-      "skill:zmerlynn/manifold-csg:.claude/skills/pr",
-      "skill:obneyai/orc:.claude/skills/qa",
-      "skill:talmolab/sleap:.claude/skills/pr",
-      "skill:kryptamine/herdr-auto-title:.claude/skills/pr",
-      "skill:wellwelwel/lagune:.claude/skills/ui",
-      "skill:llama-farm/llamafarm:.claude/skills/wt",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
-      "skill:getnao/sylph:.claude/skills/x",
-      "skill:wendor/teapod-stream:.claude/skills/pr",
-      "skill:buddiesofbudgie/budgie-desktop:.claude/skills/pr",
-      "skill:shift-editor/shift:.claude/skills/pr",
-      "skill:adamayoung/tmdb:.claude/skills/pr",
-      "skill:naipaka/onepage:.claude/skills/qa",
-      "skill:zacharyfmarion/openscad-studio:.claude/skills/pr",
-      "skill:damus-io/notedeck:.claude/skills/nd",
-      "skill:usk6666/yorishiro-proxy:.claude/skills/pr",
-      "skill:ra3orblade/swarm:.claude/skills/pr",
-      "skill:gaia-research/gaia-skill-tree:.claude/skills/pr",
-      "skill:zeuikli/claude-code-workspace:.claude/skills/pm",
-      "skill:vinix24/vnx-orchestration:.claude/skills/pm",
-      "skill:tim-hub/powerball-harness:.claude/skills/ui",
-      "skill:dirien/yet-another-agent-harness:.claude/skills/pr",
-      "skill:finos/morphir:.claude/skills/kb"
+      "skill:vercel-labs/skills:skills/find-skills"
     ],
     "popular": [
       "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills",
-      "skill:buddiesofbudgie/budgie-desktop:.claude/skills/pr",
-      "skill:adamayoung/tmdb:.claude/skills/pr",
-      "skill:kryptamine/herdr-auto-title:.claude/skills/pr",
-      "skill:wellwelwel/lagune:.claude/skills/ui",
-      "skill:talmolab/sleap:.claude/skills/pr",
-      "skill:shift-editor/shift:.claude/skills/pr",
-      "skill:llama-farm/llamafarm:.claude/skills/wt",
-      "skill:zacharyfmarion/openscad-studio:.claude/skills/pr",
-      "skill:obneyai/orc:.claude/skills/qa",
-      "skill:finos/morphir:.claude/skills/kb",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
-      "skill:damus-io/notedeck:.claude/skills/nd",
-      "skill:naipaka/onepage:.claude/skills/qa",
-      "skill:shugo/textbringer:.claude/skills/pr",
-      "skill:bikeindex/bikebook:.claude/skills/pr",
-      "skill:vinix24/vnx-orchestration:.claude/skills/pm",
-      "skill:zmerlynn/manifold-csg:.claude/skills/pr",
-      "skill:getnao/sylph:.claude/skills/x",
-      "skill:wendor/teapod-stream:.claude/skills/pr",
-      "skill:eric-tramel/slop-guard:.claude/skills/qa",
-      "skill:daaf-contribution-community/daaf:.claude/skills/gt",
-      "skill:alamenai/terrae:.claude/skills/pr",
-      "skill:pinpoint-apm/pinpoint-node-agent:.claude/skills/qa"
+      "skill:vercel-labs/skills:skills/find-skills"
     ],
-    "new": [
-      "skill:kryptamine/herdr-auto-title:.claude/skills/pr",
-      "skill:theophile-wallez/lichessneo:.claude/skills/ci",
-      "skill:ra3orblade/swarm:.claude/skills/pr",
-      "skill:yaralahruthik/find-me-a-job:.claude/skills/fh"
-    ]
+    "new": []
   }
 }
