@@ -8,7 +8,7 @@ Security fixes are applied to the current `main` branch. The project is an evolv
 
 Please avoid opening a public issue for an unpatched vulnerability that could expose credentials, modify published data, bypass branch protections, execute untrusted code, or compromise the publication workflow.
 
-Use GitHub private vulnerability reporting from the repository’s **Security** tab when available. If that channel is unavailable, email `amarel.taylor.s@gmail.com` with:
+Use GitHub private vulnerability reporting from the repository’s **Security** tab when available. If that channel is unavailable, Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/github-radar/security/advisories/new) with:
 
 - the affected file, workflow, or endpoint;
 - reproduction steps;

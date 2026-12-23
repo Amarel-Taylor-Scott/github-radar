@@ -20,7 +20,7 @@ Participants should:
 
 Maintainers may edit or remove comments, issues, nominations, pull requests, or other contributions that violate these expectations. Repeated or severe violations may result in temporary or permanent participation restrictions.
 
-Report conduct concerns privately to `amarel.taylor.s@gmail.com`. Reports will be handled as confidentially as practical and assessed in context.
+Report conduct concerns privately through [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/github-radar/security/advisories/new). Reports will be handled as confidentially as practical and assessed in context.
 
 ## Scope
 
