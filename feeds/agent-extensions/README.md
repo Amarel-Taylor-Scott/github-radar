@@ -1,6 +1,6 @@
 # Agent Extension Radar
 
-_Generated 2026-12-23T15:58:22+00:00._
+_Generated 2026-12-24T15:53:54+00:00._
 
 One discovery engine publishes four focused catalogs. Each catalog includes high-momentum, rising, popular, and new leaderboards.
 
