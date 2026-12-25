@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T15:53:54+00:00",
-  "items": 3736,
+  "generated_at": "2026-12-25T15:57:17+00:00",
+  "items": 3735,
   "catalogs": {
     "claude-skills": 20,
-    "claude-tools": 127,
+    "claude-tools": 128,
     "claude-plugins": 2588,
-    "agent-extensions": 3736
+    "agent-extensions": 3735
   },
   "publication_schema": 2,
   "normalized": true,
-  "repositories": 2785,
+  "repositories": 2784,
   "catalog_indexes": 4
 }
