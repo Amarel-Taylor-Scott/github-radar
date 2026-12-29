@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T19:24:29+00:00",
+  "generated_at": "2026-12-29T16:45:27+00:00",
   "catalog": {
     "id": "claude-skills",
     "title": "Claude Skills Radar",
@@ -13,12 +13,12 @@
   },
   "leaderboards": {
     "high_momentum": [
-      "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills"
+      "skill:vercel-labs/skills:skills/find-skills",
+      "skill:anthropics/skills:skills/academy-guide"
     ],
     "rising": [
-      "skill:anthropics/skills:skills/academy-guide",
-      "skill:vercel-labs/skills:skills/find-skills"
+      "skill:vercel-labs/skills:skills/find-skills",
+      "skill:anthropics/skills:skills/academy-guide"
     ],
     "popular": [
       "skill:anthropics/skills:skills/academy-guide",
