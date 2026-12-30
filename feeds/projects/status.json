@@ -1,18 +1,18 @@
 {
   "ok": true,
   "schema_version": 2,
-  "generated_at": "2026-12-29T17:15:51+00:00",
-  "source_commit": "9f70d998b0ae721e64ac1b11d65dd700e104ec49",
-  "projects": 2703,
+  "generated_at": "2026-12-30T16:59:59+00:00",
+  "source_commit": "8a1c984eb53d113baa9041cc991b844864b37ec6",
+  "projects": 2704,
   "catalogs": {
-    "interesting-projects": 2703,
-    "ai-agents": 212,
+    "interesting-projects": 2704,
+    "ai-agents": 213,
     "ai-engineering": 219,
     "developer-tools": 180,
-    "data-engineering": 160,
-    "cybersecurity": 176,
-    "robotics": 150,
-    "geospatial": 156,
+    "data-engineering": 161,
+    "cybersecurity": 174,
+    "robotics": 151,
+    "geospatial": 155,
     "creative-computing": 183,
     "self-hosted": 184,
     "scientific-computing": 181,
@@ -21,8 +21,8 @@
     "bioinformatics": 169,
     "civic-tech": 132,
     "accessibility": 174,
-    "game-development": 126,
-    "business-automation": 151
+    "game-development": 127,
+    "business-automation": 152
   },
   "source_health": {
     "total": 72,
@@ -33,11 +33,11 @@
   },
   "history_mode": "mixed-observed-and-provisional",
   "measurement": {
-    "observed_history_projects": 2591,
-    "fully_measured_projects": 2454,
-    "provisional_projects": 112,
+    "observed_history_projects": 2616,
+    "fully_measured_projects": 2487,
+    "provisional_projects": 88,
     "community_profiles": 220,
-    "review_flagged_projects": 1713
+    "review_flagged_projects": 1688
   },
   "publication_manifest": "publication-manifest.json",
   "audit": "audit.json",
