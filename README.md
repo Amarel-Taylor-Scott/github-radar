@@ -232,7 +232,8 @@ This project does **not** claim that a ranked repository is secure. Future secur
 ## Quickstart
 
 ```bash
-git clone https://github.com/Amarel-Taylor-Scott/github-radar
+# --depth 1 skips the long history of daily feeds (several hundred MB)
+git clone --depth 1 https://github.com/Amarel-Taylor-Scott/github-radar
 cd github-radar
 
 # General feed
@@ -307,6 +308,8 @@ Agent skill, LLM context, and prior-art references: [SKILL.md](SKILL.md) · [llm
 - **Zero-Upload Browser Playgrounds:** [amarel-taylor-scott.github.io/playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)
 - **Zero-Login Policy Contradiction Shield:** [teleionlabs.com/grader](https://teleionlabs.com/grader)
 - **Managed Multi-Workspace Analog `0-100` Org Brain:** [teleionlabs.com/pricing](https://teleionlabs.com/pricing)
+
+More of this at https://intel.teleionlabs.com
 
 ---
 
