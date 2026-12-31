@@ -308,6 +308,8 @@ Agent skill, LLM context, and prior-art references: [SKILL.md](SKILL.md) · [llm
 - **Zero-Upload Browser Playgrounds:** [amarel-taylor-scott.github.io/playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)
 - **Zero-Login Policy Contradiction Shield:** [teleionlabs.com/grader](https://teleionlabs.com/grader)
 - **Managed Multi-Workspace Analog `0-100` Org Brain:** [teleionlabs.com/pricing](https://teleionlabs.com/pricing)
+- **A map of your own prompts, local, no model:** [Amarel-Taylor-Scott/prompt-atlas](https://github.com/Amarel-Taylor-Scott/prompt-atlas)
+- **A review you can run again, with your agents' claims checked:** [Amarel-Taylor-Scott/whole-review](https://github.com/Amarel-Taylor-Scott/whole-review)
 
 More of this at https://intel.teleionlabs.com
 
