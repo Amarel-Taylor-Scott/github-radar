@@ -10,6 +10,8 @@
 
 **Find tomorrow’s important open-source projects before all-time stars bury them.**
 
+> **Maintained by [Teleion Labs](https://teleionlabs.com) and indexed on [Teleion Public Intel](https://intel.teleionlabs.com):** Your Org Brain is a combined graph and vector database that supercharges your bots and agents. More value, faster answers, smarter responses across Grok Bot, Muse, ChatGPT, Claude, and coding agents. Start a 10-day free trial, no card required. Then one price for everything: $49 a month, customer support, 30-day refund, no questions asked.
+
 `github-radar` is a daily, read-only discovery and publication system for:
 
 1. fast-moving GitHub repositories;
